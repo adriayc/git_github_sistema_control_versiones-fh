@@ -13,3 +13,15 @@
 - Tokyo Night
 - Material icon theme
 - Flow Icons (Opcional)
+
+## Sistema de Control de Versiones
+
+Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y administra los cambios realizados en los archivos de un proyecto a lo largo del tiempo. Permite guardar "instancias" de cada versión, consultar quién cambió qué y cuándo, y recuperar un estado anterior si algo sale mal.
+
+### ¿Para qué sirve?
+
+- **Mantiene un historial**: guarda cada modificación con autor, fecha y un mensaje que explica el cambio.
+- **Permite volver atrás**: puedes restaurar un archivo o el proyecto completo a una versión anterior.
+- **Facilitar el trabajo en equipo**: varias personas pueden editar el mismo proyecto y combinar sus cambios, detectando conflictos cuando existen.
+- **Permite trabajar en paralelo**: mediante ramas, un equipo puede desarrollar una función nueva o corregir un error sin alterar la versión principal.
+- **Reduce pérdidas de trabajo**: evita depender de copias como `proyecto_final_v2_definitivo.zip`, ya que todas las versiones están organizadas en un repositorio.
