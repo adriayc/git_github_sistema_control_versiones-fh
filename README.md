@@ -25,3 +25,65 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 - **Facilitar el trabajo en equipo**: varias personas pueden editar el mismo proyecto y combinar sus cambios, detectando conflictos cuando existen.
 - **Permite trabajar en paralelo**: mediante ramas, un equipo puede desarrollar una función nueva o corregir un error sin alterar la versión principal.
 - **Reduce pérdidas de trabajo**: evita depender de copias como `proyecto_final_v2_definitivo.zip`, ya que todas las versiones están organizadas en un repositorio.
+
+## Git Commands
+
+### Version
+
+- Mostrar la versión
+
+```sh
+$ git --version
+$ git -v
+```
+
+### Help
+
+- Mostrar la documentación o ayuda de todo los comandos
+
+```sh
+$ git help
+```
+
+- Mostrar la documentación o ayuda de un comando
+
+```sh
+$ git --help <COMMAND>
+$ git --help commit
+## Tecla q: para salir
+```
+
+### Config
+
+- Configuraciones iniciales
+
+```sh
+$ git config --global user.name "<YOUR_NAME>"
+$ git config --global user.email "<YOUR_EMAIL>"
+```
+
+- Mostrar o cambiar el editor de texto
+
+```sh
+# Mostrar el text editor
+$ git config --global core.editor
+
+# Cambiar el text editor
+$ git config --global core.editor "<TEXT_EDITOR>"
+$ git config --global core.editor "nano" # Recomendado!!!
+$ git config --global core.editor "vi"
+$ git config --global core.editor "code --wait" # VSCode
+
+# Ingrear al text editor (NANO)
+$ git config --global -e
+## NANO:
+### * CTRL + S - guardar cabios
+### * CTRL + X - salir
+## VI:
+### * i - insertar texto antes del cursor
+### * a - insertar texto después del cursor
+### * h, j, k, l: izquierda, abajo, arriba, derecha
+### * x - borrar el carácter bajo el cursor
+### * dd - borrar la línea completa
+### * ESC + :wq! - guardar y salir (forzado)
+```
