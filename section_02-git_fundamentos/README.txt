@@ -46,3 +46,38 @@ GIT - FUNDAMENTOS
                 ### * dd - borrar la línea completa
                 ### * ESC + :wq! - guardar y salir (forzado)
                 ```
+        + Nuestro primer repositorio
+            * Descargar y copiar el repositorio `01-evil-plan-01`
+            * Navegar dentro del repositorio
+                - Inicializar el repositorio
+                    ```sh
+                    $ git init
+                    ```
+                - Renombrar la rama actual
+                    ```sh
+                    $ git branch -M main
+                    ```
+                - Configurar la rama por defecto
+                    ```sh
+                    $ git config --global init.defaultBranch main
+                    ```
+                - Muestra el estado actual del directorio de trabajo y área de staging
+                    ```sh
+                    $ git status
+                    ```
+                - Agregar los archivos al área de staging
+                    ```sh
+                    $ git add index.html
+                    ```
+                - Muestra el estado actual del directorio de trabajo y área de staging
+                    ```sh
+                    $ git status
+                    ```
+                - Remover o quitar del área de staging
+                    ```sh
+                    # Usando reset
+                    $ git reset index.html
+
+                    # Usando restore                
+                    $ git restore --staged index.html       # Recomendado!!!
+                    ```

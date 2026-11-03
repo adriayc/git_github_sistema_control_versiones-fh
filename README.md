@@ -87,3 +87,60 @@ $ git config --global -e
 ### * dd - borrar la línea completa
 ### * ESC + :wq! - guardar y salir (forzado)
 ```
+
+- Establecer una nueva rama predeterminada global
+
+```sh
+$ git config --global init.defaultBranch main
+```
+
+### init
+
+- Inicializar el repositorio
+
+```sh
+$ git init
+```
+
+### Branch
+
+- Renombrar una rama
+
+```sh
+# Si te encuentras actualmente en la rama actual
+$ git branch -M <BRANCH_NAME>
+$ git branch -M main
+```
+
+### Status
+
+- Muestra el estado actual del repositorio
+
+```sh
+$ git status
+```
+
+### ADD
+
+- Agregar cambios al área de staging
+
+```sh
+# Agregar un archivo
+$ git add <FILE>
+```
+
+### Reset
+
+- Eliminar los cambios del área de staging
+
+```sh
+$ git reset <FILE>
+```
+
+### Restore
+
+- Eliminar los cambios del área de staging
+
+```sh
+$ git restore --staged <FILE>
+```
