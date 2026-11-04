@@ -94,6 +94,12 @@ $ git config --global -e
 $ git config --global init.defaultBranch main
 ```
 
+- Covierte automáticamente los saltos de línea (Warning especialmente de Windows).
+
+```sh
+$ git config core.autocrlf true
+```
+
 ### init
 
 - Inicializar el repositorio
