@@ -81,3 +81,32 @@ GIT - FUNDAMENTOS
                     # Usando restore                
                     $ git restore --staged index.html       # Recomendado!!!
                     ```
+        + Flujo normal en git
+            * Muestra el estado actual del directorio de trabajo y área de staging
+                ```sh
+                $ git status
+                ```
+            * Agregar todos los archivos
+                ```sh
+                $ git add .
+                ```
+            * Remove o quitar todos del área de staging
+                ```sh
+                $ git reset
+                ````
+            * Remover o quitar un archivo del área de staging
+                ```sh
+                $ git restore --staged index.html       # Recomendado!!!
+                ```
+            * Agregar todos los archivos
+                ```sh
+                $ git add .
+                ```
+            * Regitrar los cambios en el repositorio
+                ```sh
+                $ git commit -m "Initial commit - Primer commit"
+                ```
+            * Muestra el estado actual del directorio de trabajo y área de staging
+                ```sh
+                $ git status
+                ```

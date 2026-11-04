@@ -133,6 +133,9 @@ $ git status
 ```sh
 # Agregar un archivo
 $ git add <FILE>
+
+# Agregar todos los archivos
+$ git add .
 ```
 
 ### Reset
@@ -143,10 +146,54 @@ $ git add <FILE>
 $ git reset <FILE>
 ```
 
+- Eliminar todos los cambios del área de staging
+
+```sh
+$ git reset
+```
+
 ### Restore
 
 - Eliminar los cambios del área de staging
 
 ```sh
 $ git restore --staged <FILE>
+```
+
+### Commit
+
+**feat:** Añade una nueva caracteristica o funcionalidad al proyecto.
+
+**fix:** Corrige un error o bug en el código.
+
+**docs:** Cambios exclusivos en la documentación (README, comentarios, etc).
+
+**style:** Cambios que no afectan al significado del código (espacios en blanco, formato, punto y coma).
+
+**refactor:** Refactorización del código que no corrige un bug ni añade una nueva caracteristica.
+
+**perf:** Cambios orientados a mejorar el rendimiento.
+
+**test:** Añadir tests nuevos o corregir los ya existentes.
+
+**build:** Cambios en el sistema de compilación o dependencias externas.
+
+**ci:** Cambios en los archivos de configuración y scripts de integración continua (CI/CD).
+
+**chore:** Tareas de mantenimiento general que no modifican el código de producción ni los tests.
+
+**revert:** Revierte un commit anterior.
+
+Ejemplo:
+
+```sh
+# El mensaje del commit debe ser una `acción en el presente`
+$ feat: agregar validación de correo en el formulario
+```
+
+- Registar los cambios en el repositorio
+
+```sh
+$ git commit -m "<MESSAGE>"
+$ git commit -m "Initial commit"
 ```
