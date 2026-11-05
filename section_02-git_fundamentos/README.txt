@@ -186,3 +186,49 @@ GIT - FUNDAMENTOS
                 # Formato corto
                 $ git log --oneline
                 ```
+        + Creando alias para nuestros comandos
+            * Modifcar algunas líneas de código del respositorio.
+            * Muestra el estado actual del directorio de trabajo y área de staging
+                ```sh
+                $ git status --short
+                ```
+            * Crear un alias del `git status -s`
+                ```sh
+                $ git config --global alias.s "status s"
+                ```
+            * Mostrar el estado en formato corto (con alias)
+                ```sh
+                $ git s
+                ```
+            * Actualizar el alias
+                ```sh
+                $ git config --global -e
+                ## [alias]
+                ##          s = status -sb      // Agregamos `b` para mostrar la información de las ramas
+                ## CTRL + s y CTRL + x
+                ```
+            * Mostrar el estado en formato corto y la información de ramas (con alias)
+                ```sh
+                $ git s
+                ```
+            * Crear un alias del `git log --oneline --graph --all --decorate`
+                ```sh
+                $ git config --global alias.lg "log --oneline --graph --all --decorate"
+                ```
+            * Mostrar el historial de cambios con formato corto, representación gráfica, todas las referencias y indicadores visuales (con alias)
+                ```sh
+                $ git lg
+                ```
+            * Actualiar los alias
+                ```sh
+                $ git config --global -e
+                ## [alias]
+                ##     ...
+                ##      lgf = log --pretty=format:'%h - %an, %ar: %s'
+                ## CTRL + s y CTRL + x
+                ```
+            * Mostrar el historial de cambios con el hash, author, cuando se modifico y mensaje del commit (con alias)
+                ```sh
+                $ git lgf
+                ```
+            

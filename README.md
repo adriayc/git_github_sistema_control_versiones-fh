@@ -256,3 +256,19 @@ $ git log --author='Adriano'
 # A partir de un termino de busqueda
 $ git log --grep="chore"
 ```
+
+### Alias
+
+- Crear un alias
+
+```sh
+# Alias para mostrar los estados de cambios en formato corto `git status -s`
+$ git config --global.<ALIAS> "<COMMAND>"
+$ git config --global.s "status -s"
+```
+
+- Usar el alias para mostar los estados de cambios en formato corto
+
+```sh
+$ git s
+```
