@@ -110,3 +110,17 @@ GIT - FUNDAMENTOS
                 ```sh
                 $ git status
                 ```
+        +  ¿Qué hace git por nosotros en estos momentos?
+            * Borrar por error algunas líneas de código del repositorio!!!.
+            * Descartar cambios locales no confirmados
+                ```sh
+                # Descartar todos los cambios
+                $ git restore .
+
+                # Descartar los cambios de una archivo especifico
+                $ git restore index.html
+                ```
+            * Descartar todos los cambios no guardados (no confirmados) [No se recomienda su uso!!!]
+                ```sh
+                $ git checkout -- .
+                ```

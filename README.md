@@ -197,3 +197,26 @@ $ feat: agregar validación de correo en el formulario
 $ git commit -m "<MESSAGE>"
 $ git commit -m "Initial commit"
 ```
+
+### Restore
+
+- Descartar todos los cambios locales no confirmados
+
+```sh
+$ git restore .
+```
+
+- Descartar los cambios de un archivo no confirmado
+
+```sh
+$ git restore <FILE>
+$ git restore index.html
+```
+
+### Checkout
+
+- Descartar todos los cambios no confirmados (No recomenado su uso!!!)
+
+```sh
+$ git checkout -- .
+```
