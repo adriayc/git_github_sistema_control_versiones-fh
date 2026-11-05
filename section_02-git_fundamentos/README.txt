@@ -124,3 +124,28 @@ GIT - FUNDAMENTOS
                 ```sh
                 $ git checkout -- .
                 ```
+        + Tarea: Proyecto Omega
+            * Modificar lineas de código:
+                1. Modificar las coordenadas de la línea 24 del archivo `script.js`.
+                2. Modificar el texto de la línea 6 del archivo `index.html`.
+            * Muestra el estado actual del directorio de trabajo y área de staging
+                ```sh
+                $ git status
+                ```
+            * Agregar todos los cambios al staging
+                ```sh
+                $ git add .
+                ```
+            * Registrar los cambios en el repositorio
+                ```sh
+                $ git commit -m "chore: Cambiar las coordenadas y el título"
+                ```
+            * Modificar algunas líneas de código por error!!!
+            * Remover o quitar del área de staging
+                ```sh
+                # Restaurar de todos los archivos
+                $ git restore .
+
+                # Restaurar de una archivo específico
+                $ git restore script.js
+                ```
