@@ -126,6 +126,12 @@ $ git branch -M main
 $ git status
 ```
 
+- Muestra el estado actual del respositorio (en formato corto)
+
+```sh
+$ git status -s
+```
+
 ### ADD
 
 - Agregar cambios al área de staging
@@ -219,4 +225,34 @@ $ git restore index.html
 
 ```sh
 $ git checkout -- .
+```
+
+### Log
+
+- Ver historial de cambios
+
+```sh
+$ git log
+## :q - para salir
+
+# Formato largo
+$ git log -p
+
+# Formato corto
+$ git log --oneline
+
+# Historial de confirmaciones (commits) con estadisticas de los archivos modificados
+$ git log --stat
+
+# De los últimos dos cambios
+$ git log -2
+
+# De hace 2 semanas
+$ git log --since="2 weeks ago"
+
+# De un usuario particular
+$ git log --author='Adriano'
+
+# A partir de un termino de busqueda
+$ git log --grep="chore"
 ```

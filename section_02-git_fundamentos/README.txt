@@ -149,3 +149,40 @@ GIT - FUNDAMENTOS
                 # Restaurar de una archivo específico
                 $ git restore script.js
                 ```
+        + Git Log: ver historial de cambios
+            * Crear y agregar contenido al archivo `README.md`.
+            * Muestra el estado actual del directorio de trabajo y área de staging
+                ```sh
+                $ git status
+
+                # Proporciona el resultado en formato corto
+                $ git status -s
+                ```
+            * Agregar y registrar los cambios por medio de `Source Control` de VSCode.
+                1. Agrear los cambios «+».
+                2. Mensaje: chore: `Agregar una descripción en el archivo README` y click 'Commit'.
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log
+
+                # Formato largo
+                $ git log -p
+
+                # Historial de confirmaciones (commits) con estadisticas de los archivos modificados
+                $ git log --stat
+
+                # De los últimos dos cambios
+                $ git log -2
+
+                # De hace 2 semanas
+                $ git log --since="2 weeks ago"
+
+                # De un usuario particular
+                $ git log --author='Adriano'
+
+                # A partir de un termino de busqueda
+                $ git log --grep="chore"
+
+                # Formato corto
+                $ git log --oneline
+                ```
