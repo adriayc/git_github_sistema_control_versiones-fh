@@ -271,6 +271,9 @@ $ git log --author='Adriano'
 
 # A partir de un termino de busqueda
 $ git log --grep="chore"
+
+# De un archivo en específico
+$ git log <PATH_FILE>
 ```
 
 ### Alias

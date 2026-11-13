@@ -274,3 +274,67 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 ```sh
                 $ git commit -am "fix: cambiar nombre de salvar-mundo.md a destruir-mundo.md"
                 ```
+        + Cambiar el nombre y eliminar archivos fuera de git.
+            * Renombrar manualmente el archivo `robo-banco-mundial.md` por `robo-banco-metropolis.md`.
+            * Mostrar el estado actual
+                ```sh
+                $ git status
+                ```
+            * Agregar los cambios al staging
+                ```sh
+                $ git add .
+                ```
+            * Mostrar el estado actual
+                ```sh
+                $ git status
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "fix: renombrar robo-banco-mundial a robo-banco-metropolis"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+
+                # De un archivo en espacifico
+                $ git log planes/robo-banco-metropolis.md
+                ```
+            * Actualizamos el contenido del archivo `robo-banco-metropolis.md`.
+            * Agrear y guardar cambios
+                ```sh
+                $ git commit -am "chore: agregar conlusión"
+                ```
+            * Mostrar el historial de cambios de una archivo
+                ```sh
+                $ git log planes/robo-banco-metropolis.md
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Copiar el HASH para realizar viajes por el tiempo.
+            * Deshacer los commits descartando cambios (destructivo)
+                ```sh
+                $ git reset --hard 53a5e6
+                ```
+            * Agregar los cambios al staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "reset: moving to 53a5e6"
+                ```
+            * Eliminar el archivo `super-suero.md` el directorio `planes/`.
+            * Agregar los cambios al staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: eliminar super-suero"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
