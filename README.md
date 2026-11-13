@@ -338,3 +338,11 @@ $ git reset --hard HASH_ID^
 $ git reset --hard HEAD^
 $ git reset --hard HEAD~1
 ```
+
+### Reflog
+
+- Muestra el historila local de movimiento de HEAD y las ramas (commmit, cambios de rama, reset, merge, rebase y checkout)
+
+```sh
+$ git reflow
+```

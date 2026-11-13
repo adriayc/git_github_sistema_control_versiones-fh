@@ -216,3 +216,21 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 $ git reset --hard HEAD^
                 $ git reset --hard HEAD~1
                 ```
+        + Git reflog - historial de cambios
+            * Mostrar el historial local de movimiento del HEAD (cambios de rama, commits, resets o rebases)
+                ```sh
+                $ git refleg
+                ```
+            * Copiar un HASH_ID que muestra `git reflog`. 
+            * Deshacer los commits descatando cambio (destructivo)
+                ```sh
+                $ git reset --hard 45ead59
+                ```
+            * Agregar los cambios al área de staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar plan super-suero.md + descripción"
+            
