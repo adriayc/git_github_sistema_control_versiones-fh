@@ -94,4 +94,56 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 ```sh
                 $ git log --oneline --graph
                 ```
-            
+        + Preparar respositorio para viajes en el tiempo.
+            * Descargar y agregar el repositorio.
+            * Agregar un archivo al área de staging
+                ```sh
+                $ git add README.md
+                ```
+            * Muestra el estado actual del repositorio
+                ```sh
+                $ git status
+                ```
+            * Guardar o confirmar los cambios
+                ```sh
+                $ git commit -m "docs: agregar y actualizar la instrucciones actualizadas con la nueva organización"
+                ```
+            * Agregar un archivo al área de staging
+                ```sh
+                $ git add misiones.yaml
+                ```
+            * Guardar o confirmar los cambios
+                ```sh
+                $ git commit -m "docs: agregar misiones.yaml"
+                ```
+            * Agregar todos los archivos de un directorio
+                ```sh
+                $ git add guardias/
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar guaridas"
+                ```
+            * Agrear y guardar los cambios de `inteligencia/`, `miembros/` y `planes/`.
+            * Crear un nuevo achivo en la raiz del repositorio `.gitignore`.
+            * Agregar todo los archivos restantes al área de staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar cambios
+                ```sh
+                $ git commit -m "feat: agregar git ignore"
+                ```
+            * Renombrar el mensaje del commit
+                ```sh
+                $ git commit --amend -m "feat: agregar gitignore"
+                ```
+            * Agrear un nuevo miembro en el `README.md`.
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "docs: agregar a Green Goblin"
+                ```

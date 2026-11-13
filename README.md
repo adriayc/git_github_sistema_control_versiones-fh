@@ -26,6 +26,10 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 - **Permite trabajar en paralelo**: mediante ramas, un equipo puede desarrollar una función nueva o corregir un error sin alterar la versión principal.
 - **Reduce pérdidas de trabajo**: evita depender de copias como `proyecto_final_v2_definitivo.zip`, ya que todas las versiones están organizadas en un repositorio.
 
+## .gitgnore
+
+`.gitignore` es una archivo de texto que le indica al Git qué archivos o carpetas no deben rastrearse en un repositorio. Sirve para excluir archivos temporales, generados, personales o con datos sensibles, evitando que se incluyan en los commits.
+
 ## Git Commands
 
 ### Version
