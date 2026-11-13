@@ -300,3 +300,41 @@ $ git diff
 # Compara los cambios que ya están en el área de preparación
 $ git diff --staged
 ```
+
+### Reset
+
+- Deshacer commit(s) conservando cambios con state
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --soft HASH_ID
+
+# Deshacer el último commit
+$ git reset --soft HEAD^
+$ git reset --soft HEAD~1
+```
+
+- Deshacer commit(s) conservando cambios sin stage
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --mixed HASH_ID
+
+# Deshacer el último commit
+$ git reset --mixed HEAD^
+$ git reset --mixed HEAD~1
+```
+
+- Deshacer commit(s) descartando cambios (destructivo)
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --hard HASH_ID
+
+# Deshacer un commit antes a HASH
+$ git reset --hard HASH_ID^
+
+# Deshacer el último commit
+$ git reset --hard HEAD^
+$ git reset --hard HEAD~1
+```

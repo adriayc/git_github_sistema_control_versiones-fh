@@ -147,3 +147,72 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 ```sh
                 $ git commit -am "docs: agregar a Green Goblin"
                 ```
+        + Git reset y viajes en el tiempo.
+            * Agregar un nuevo plan en el directorio `planes/`.
+            * Agregar los cambios al área de staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar super-suero.md"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Deshacer los commits convervando cambios en stage
+                ```sh
+                # Deshacer los commits posteriores a HASH
+                $ git reset --soft 3ee4dc4
+
+                # Deshacer el último commit
+                $ git reset --soft HEAD^
+                $ git reset --soft HEAD~
+                $ git reset --soft HEAD~1
+                ```
+            * Mostrar el estado actual
+                ```sh
+                $ git status
+                ```
+            * Agregar los cambios al área de staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar plan super-suero.md + descripción"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Deshacer los commits convervando cambios sin stage
+                ```sh
+                # Deshacer los commits posteriores a HASH
+                $ git reset --mixed 3ee4dc4
+
+                # Deshacer el último commit
+                $ git reset --mixed HEAD^
+                $ git reset --mixed HEAD~1
+                ```
+            * Mostrar el estado actual
+                ```sh
+                $ git status
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Deshacer los commits descartando cambios (destructivo)
+                ```sh
+                # Deshacer los cambios posteriores a HASH
+                $ git reset --hard a2165ff
+
+                # Deshacer un commit antes del HASH
+                $ git reset --hard 3ee4dc4^
+
+                # Deshacer el último commit
+                $ git reset --hard HEAD^
+                $ git reset --hard HEAD~1
+                ```
