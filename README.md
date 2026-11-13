@@ -337,6 +337,9 @@ $ git reset --hard HASH_ID^
 # Deshacer el último commit
 $ git reset --hard HEAD^
 $ git reset --hard HEAD~1
+
+# Deshacer los últimos cambios (sin confirmar)
+$ git reset --hard
 ```
 
 ### Reflog
@@ -345,4 +348,20 @@ $ git reset --hard HEAD~1
 
 ```sh
 $ git reflow
+```
+
+### Mv
+
+- Mover o renombrar un archivo o carpeta ya rastreada
+
+```sh
+$ git mv CURRENT_FILE_PATH NEW_FILE_PATH
+```
+
+### Rm
+
+- Eliminar archivos del área de staging y directorio de trabajo
+
+```sh
+$ git rm <FILE_PATH>
 ```

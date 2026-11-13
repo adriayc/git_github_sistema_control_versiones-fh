@@ -233,4 +233,44 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
             * Guardar los cambios
                 ```sh
                 $ git commit -m "feat: agregar plan super-suero.md + descripción"
-            
+        + Git rm y mv - cambiar y eliminar archivos
+            * Crear un nuevo archivo `salvar-mundo.md` en directorio `planes/`.
+            * Agregar los cambio al staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar salvar-mundo.md"
+                ```
+            * Agregar mas planes para destruir el mundo en el archivo `salvar-mundo.md`.
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "feat: agregar nuevo pasos"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Renombrar manualmente el nombre del archivo `salvar-mundo.md` por `destruir-mundo.md`.
+            * Deshacer los últimos cambios (destructivo)
+                ```sh
+                $ git reset --hard
+                ```
+            * Borra manulamente el archivo `destruir-mundo.md`.
+            * Mover o renombrar un archivo o carpeta ya rastreada
+                ```sh
+                $ git mv planes/salvar-mundo.md planes/destruir-mundo.md
+                ```
+            * Mostrar el estado actual
+                ```sh
+                $ git status
+                ```
+            * Agregar los cambio al staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -am "fix: cambiar nombre de salvar-mundo.md a destruir-mundo.md"
+                ```
