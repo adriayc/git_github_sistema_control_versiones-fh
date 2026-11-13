@@ -272,3 +272,15 @@ $ git config --global.s "status -s"
 ```sh
 $ git s
 ```
+
+### Diff
+
+- Mostrar las diferencias o cambios entre distintos estados
+
+```sh
+# Compara lo que tienes en el directorio de trabajo con el área de staging
+$ git diff
+
+# Compara los cambios que ya están en el área de preparación
+$ git diff --staged
+```
