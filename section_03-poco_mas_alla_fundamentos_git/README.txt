@@ -58,5 +58,40 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 ```sh
                 $ git commit -m "docs: agregar a Joker al README"
                 ```
-
+        + Git amend - actualizar mensaje de commit
+            * Agregar un nuevo miembro en archivo `README.md`.
+            * Agregar (modifica o elimina) los archivos que se han estado rastreando y luego guarda los cambios
+                ```sh
+                $ git commit -am "docs: agregar a tanos"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Modificar el último commit local (permite añadir cambios omitidos o corregir el mensaje)
+            ```sh
+            $ git commit --amend -m "docs: agregar a Thanos"
+            ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Agregar otro nuevo miembro en archivo `README.md`.
+            * Deshacer el último commit, pero mantiene todos los cambios en área de staging
+                ```sh
+                $ git reset --soft HEAD^
+                $ git reset --soft HEAD~
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Agregar (modifica o elimina) los archivos que se han estado rastreando y luego guarda los cambios
+                ```sh
+                $ git commit -am "docs: agregar a Thanos y Magneto"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
             

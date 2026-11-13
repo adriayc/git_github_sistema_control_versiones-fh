@@ -204,6 +204,18 @@ $ git commit -m "<MESSAGE>"
 $ git commit -m "Initial commit"
 ```
 
+- Renemobrar el nombre del commit
+
+```sh
+$ git commit --amend -m "NEW_MESSAGE"
+```
+
+- Agregar y guardar los cambios
+
+```sh
+$ git commit -am "MESSAGE"
+```
+
 ### Restore
 
 - Descartar todos los cambios locales no confirmados
