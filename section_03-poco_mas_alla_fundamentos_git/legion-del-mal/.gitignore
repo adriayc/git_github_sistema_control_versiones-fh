@@ -1,2 +1,15 @@
 # Achivos y Directorios excluidos del repositorio
 codigos-lanzamiento.env
+
+# Directorios
+# Archivo generados automáticamente
+dist/
+node_modules/
+
+# Ignorar todos archivos
+logs/server*.log
+# No ignorar un archivo (rastrear archivo)
+!logs/server.log 
+
+# Archivos
+*.env

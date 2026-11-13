@@ -30,6 +30,10 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 
 `.gitignore` es una archivo de texto que le indica al Git qué archivos o carpetas no deben rastrearse en un repositorio. Sirve para excluir archivos temporales, generados, personales o con datos sensibles, evitando que se incluyan en los commits.
 
+## .gitkeep
+
+`.gitkeep` es un archivo vacío de marcador que se coloca dentro de una carpeta para que Git pueda conservar esa carpeta en el respositorio.Git no rastrea directorios vacios: rastrea archivos, por lo que una carpeta sin contenido no se incluirá en un commit ni aparecerá al cloar el proyecto.
+
 ## Git Commands
 
 ### Version

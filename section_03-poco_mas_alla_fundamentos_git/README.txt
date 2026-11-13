@@ -338,3 +338,32 @@ UN POCO MÁS ALLÁ DE LOS FUNDAMENTOS DE GIT
                 ```sh
                 $ git log --oneline --graph
                 ```
+        + gitignore - excluir y añadir excepciones.
+            * Crear un archivo y directorios en el proyecto:
+                1. .env
+                2. .env.example
+                4. dist/
+                4 node_modules/
+                5. logs/
+            * Agregar los directorios y archivos al `.gitignore`.
+            * Guardar cambios
+                ```sh
+                $ git commit -am "fix: corregir reglas de .gitignore"
+                ```
+            * Agregar los cambios al staging
+                ```sh
+                $ git add .
+                ```
+            * Guardar cambios
+                ```sh
+                $ git commit -m "docs: agregar .env.example"
+                ```
+            * Modificar el último commit local
+                ```sh
+                $ git commit --amend -m "docs: agregar .env.example y servel.log"
+                ```
+            * Mostrar el histial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            
