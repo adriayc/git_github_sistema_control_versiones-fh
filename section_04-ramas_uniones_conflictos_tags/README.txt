@@ -91,4 +91,42 @@ RAMAS, UNIONES, CONFLICTOS Y TAGS
                 ```sh
                 $ git branch -d rama-villanos
                 ```
-        
+        + Trabajar en ramas no es opcional
+            * NOTA: No se recomienda nunca, nunca trabajar en la rama `main` pero si crear otras ramas a partir de la rama `main`.
+            * Crear un archivo `robo-plan-01.md` en el directorio `planes/`.
+            * Mostrar el estado actual de los cambios
+                ```sh
+                $ git status
+                ```
+            * Existe un archivo sin tracking (seguimiento) por lo tanto se puede crear y cambiar a una nueva rama.
+            * Crear y cambiar a una nueva rama
+                ```sh
+                $ git switch -c rama-robo-plan
+                ```
+            * Agregar los cambios al stagin area
+                ```sh
+                $ git add .
+                ```
+            * Guardar o confirmar los cambios
+                ```sh
+                $ git commit -m "feat: agregar nuevo plan"
+                ```
+            * Descartaremos la funcionalid de la `rama-robo-plan` y continuamos con la rama `main`.
+            * Cambiar de rama
+                ```sh
+                $ git switch main
+                ```
+            * Eliminar la rama
+                ```sh
+                $ git branch -d rama-robo-plan
+                ```
+            * NOTA: Error - the branch `rama-robo-plan` is not fully merged.
+            * Eliminar la rama (Forzada)
+                ```sh
+                $ git branch -D rama-robo-plan
+                ```
+            * Listar todas las rama
+                ```sh
+                $ git branch
+                ```
+            

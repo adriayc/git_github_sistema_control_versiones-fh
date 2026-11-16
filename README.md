@@ -409,6 +409,12 @@ $ git branch
 $ git branch <BRANCH-NAME>
 ```
 
+- Crear y cambiar de rama
+
+```sh
+$ git switch -c <BRANCH-NAME>
+```
+
 - Cambiar de rama
 
 ```sh
@@ -424,5 +430,9 @@ $ git merge <BRANCH-NAME>
 - Eliminar la rama
 
 ```sh
+# Solo si ya fue fusionada
 $ git branch -d <BRANCH-NAME>
+
+# Si tiene cambios sin fusionar y los quieres descartar
+$ git branch -D <BRANCH-NAME>
 ```
