@@ -394,3 +394,35 @@ $ git mv CURRENT_FILE_PATH NEW_FILE_PATH
 ```sh
 $ git rm <FILE_PATH>
 ```
+
+### Branch
+
+- Listar todas las ramas
+
+```sh
+$ git branch
+```
+
+- Crear una nueva rama
+
+```sh
+$ git branch <BRANCH-NAME>
+```
+
+- Cambiar de rama
+
+```sh
+$ git switch <BRANCH-NAME>
+```
+
+- Fusionar o integrar los cambios de una raama a otra
+
+```sh
+$ git merge <BRANCH-NAME>
+```
+
+- Eliminar la rama
+
+```sh
+$ git branch -d <BRANCH-NAME>
+```
