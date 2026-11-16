@@ -129,4 +129,47 @@ RAMAS, UNIONES, CONFLICTOS Y TAGS
                 ```sh
                 $ git branch
                 ```
+        + Merge: Union automática
+            * Crear y cambiar a una nueva rama
+                ```sh
+                $ git switch -c rama-nuevos-villanos
+                ```
+            * Actualizos el contenido del archivo `villanos.md`.
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "docs: actualizar docs" 
+                ```
+            * Actualizos el contenido del archivo `villanos.md`.
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "feat: agregar Dark sied"
+                ```
+            * Mostrar la lista cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Cambiar de rama
+                ```sh
+                $ git switch main
+                ```
+            * NOTA: No se recomienda realizar modificaciones en la rama `main` (No recompendable!!!).
+            * Actualir el archivo `robo-banco-metropolis.md`.
+            * Agreger y confirmar los cambios
+                ```sh
+                $ git commit -am "feat: agregar dispositivo"
+                ```
+            * Mostrar la lista cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Se visualiza dos cambios en la rama `rama-nuevos-villanos` y un cambio en la rama `main` pero se modificó diferentes archivos.
+            * Fusionar o integrar los cambios de una rama en otra
+                ```sh
+                $ git merge rama-nuevos-villanos
+                ```
+            * Se abré el `MERGE_MSG` (Open nano/vi editor) el cual permite modificar el mensaje y confirmar el commit.
+            * Mostrar la lista cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
             
