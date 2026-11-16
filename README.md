@@ -34,6 +34,28 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 
 `.gitkeep` es un archivo vacío de marcador que se coloca dentro de una carpeta para que Git pueda conservar esa carpeta en el respositorio.Git no rastrea directorios vacios: rastrea archivos, por lo que una carpeta sin contenido no se incluirá en un commit ni aparecerá al cloar el proyecto.
 
+## Branch
+
+Una Branch (rama) en Git es una línea independiente de desarrollo: te permite trabajar en una función, corrección o experimento sin modificar directamente la rama principal, normalmente `main`.
+
+### Fast-Forward
+
+Fast-forward en Git es una forma de fusionar ramas en la que Git simplemente mueve el puntero de la rama destino hacia el último commit de la rama que estás integrando. No crea un commit de fusión porque no hay divergencia entre las ramas.
+
+### Unión automática
+
+La unión automática en Git (merge automático) ocurre cuando Git puede combinar los cambios de dos ramas sin que una persona tenga que resolver conflictos. Git compara las líneas modificadas de cada rama y las integra si no se superponen.
+
+### Merge con conflictos
+
+Un merge con conflictos ocurre cuando Git intenta unir dos ramas, pero encuentra cambios incompatibles que no puede decidir automáticamente. Normalmente sucede cuando dos personas modifican las mimas líneas del mismo archivo, o cuando una modifica un archivo y otra la elimina.
+
+Formas de evitar conflictos:
+
+- **Git rebase**
+
+`Git rebase` sirve para reaplicar los commits de tu rama actual sobre otra base, nomarmalmente la versión más reciente de `main`. A diferencia de `git merge` no crea necesariamente un commit de fusión: reorganiza tu historial para que parezca que trabajaste desde la base actualizada.
+
 ## Git Commands
 
 ### Version
