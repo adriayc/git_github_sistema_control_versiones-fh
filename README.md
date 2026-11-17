@@ -56,6 +56,17 @@ Formas de evitar conflictos:
 
 `Git rebase` sirve para reaplicar los commits de tu rama actual sobre otra base, nomarmalmente la versión más reciente de `main`. A diferencia de `git merge` no crea necesariamente un commit de fusión: reorganiza tu historial para que parezca que trabajaste desde la base actualizada.
 
+## Tags (Etiquetas)
+
+Los tags en Git son etiquestas que marcan un punto específico del historial, normalmente para identificar una versión o release, como `v2.1.0`. A diferencia de una rama, un tag normalmente no se mueve: sique apuntando al mismo commit.
+
+En `v2.1.0`, los números suelen seguir **_versionado semántico_** _(Sematic Versioning)_ (vMAJOR.MINOR.PATCH):
+
+- **v** - Prefijo opcional de "versión"
+- **2** - MAJOR: cambios que rompen compatibilidad (cambios grandes o incompatibles)
+- **1** - MINOR: nuevas funciones compantibles (funciones nuevas)
+- **0** - PATCH: correcciones de errores (bug fixes o correcciones pequeñas)
+
 ## Git Commands
 
 ### Version
