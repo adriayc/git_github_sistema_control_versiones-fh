@@ -438,6 +438,12 @@ $ git switch <BRANCH-NAME>
 $ git merge <BRANCH-NAME>
 ```
 
+- Cancerlar la fusión (meger) en curso
+
+```sh
+$ git merge --abort
+```
+
 - Eliminar la rama
 
 ```sh
@@ -446,4 +452,41 @@ $ git branch -d <BRANCH-NAME>
 
 # Si tiene cambios sin fusionar y los quieres descartar
 $ git branch -D <BRANCH-NAME>
+```
+
+## Tag
+
+- Crear un tag (Etiqueta)
+
+```sh
+# Tag que apunta al HEAD o último commit (sin semantic versioning)
+$ git tag <TAG-NAME>
+
+# Tag que apunta al HEAD o último commit (con semantic versioning)
+$ git tag -a <TAG_VERSION> -m "<TAG MESSAGE>"
+$ git tag -a v1.0.0 -m "Versión 1.0.0"
+
+# Tag que a un past commit
+$ git tag -a <TAG_VERSION> <COMMIT-HASH> -m "<TAG MESSAGE>"
+$ git tag -a v1.0.0 ffb48f0 -m "Versión 1.0.0"
+```
+
+- Listar todos los tags
+
+```sh
+$ git tag
+```
+
+- Mostrar información detalla de un tag
+
+```sh
+$ git show <TAG_VERSION>
+$ git show v1.0.0
+```
+
+- Eliminar un tag (localmente)
+
+```sh
+$ git tag -d <TAG_VERSION>
+$ git tag -d v1.0.0
 ```

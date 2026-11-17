@@ -226,3 +226,46 @@ RAMAS, UNIONES, CONFLICTOS Y TAGS
                 $ git branch -d rama-conflicto rama-nuevos-villanos
                 ```
         + Tags - Etiquestas
+        + Git tag: Crear Etiquetas
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Crear un tag sin semantic versioning (no recomenado)
+                ```sh
+                # Tag apunta al HEAD (último commit)
+                $ git tag primer-tag
+                ```
+            * Mostrar la información detallada de un tag y commit asociado
+                ```sh
+                $ git show primer-tag
+                ```
+            * Eliminar un tag
+                ```sh
+                $ git tag -d primer-tag
+                ```
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Crear un tag anotado o semantic versioning (recomendado)
+                ```sh
+                $ git tag -a v1.0.0 -m "Versión 1.0.0 - Tamal"
+                ```
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Copiar un HASH de un commit.
+            * Crear un tag con semantic versioning
+                ```sh
+                $ git tag -a v0.1.0 ffb48f0 -m "Versión 0.1.0 - Pre-Tamal"
+                ```
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Mostrar información detallada de un tag
+                ```sh
+                $ git show v0.1.0
+                ```
