@@ -172,4 +172,56 @@ RAMAS, UNIONES, CONFLICTOS Y TAGS
                 ```sh
                 $ git log --oneline --graph
                 ```
-            
+        + Merge: Uniones con conflictos
+            * Crear y cambiar de rama
+                ```sh
+                $ git switch -c rama-conflicto
+                ```
+            * Actualizar el contenido del archivo `base-lunar.md`.
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "feat: agregar coordenadas y actualizar proyecto krypton v2.0"
+                ```
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Cambiar de rama
+                ```sh
+                $ git switch main
+                ```
+            * NOTA: No se recominda realizar cambios directamente en la rama `main`.
+            * Actualizar el contenido del archivo `base-lunar.md`, modificamos la misma línea que la `rama-conflicto`.
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "chore: actualizar proyecto krypton a v3.0"
+                ```
+            * Fusionar o integrar los cambios de una rama en otra
+                ```sh
+                $ git merge rama-conflicto
+                ```
+            * Muestra: `CONFLICT (content): Merge conflict in FILE_NAME`.
+            * Mostrar el estado de los cambios
+                ```sh
+                $ git status
+                ```
+            * Abrir el/los archivo(s) y resolver el/los conflicto(s) manualmente.
+            * Agregar los cambos al staging area
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "fix: resolver conflicto - unir rama-conflicto con main"
+                ```
+            * Mostrar la lista de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Mostrar el estado de los cambios
+                ```sh
+                $ git 
+            * Eliminar ramas
+                ```sh
+                $ git branch -d rama-conflicto rama-nuevos-villanos
+                ```
