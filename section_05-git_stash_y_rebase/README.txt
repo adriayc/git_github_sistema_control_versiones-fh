@@ -72,4 +72,68 @@ GIT STASH Y REBASE
                 ```sh
                 $ git stash drop
                 ```
-        
+        + Git stash: Conflictos y auto merge
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Actualizamos la sección de "Estructura de la organización" del archivo `README.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Actualizamos la misma sección de "Estructura de la organización" del archivo `README.md`.
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "docs: agregar nueva misiones"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Recuperar y eliminar el cambios termporales
+                ```sh
+                $ git stash pop
+                ```
+            * WARNING: CONFLICT (content): Merge conflict in <FILE>
+            * Resolver los conflictos manualmente!!!
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "docs: actualizar readme con instrucciones" 
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Actualizar el texto "Estructura de la organización" del archivo `README.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Actualizamos el texto "El Consejo de Villanos" del archivo `README.md`.
+            * NOTA: No se modificaron la misma línea de texto o código.
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "docs: actualizar consejo de villanos" 
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Recuperar y eliminar el cambios termporales
+                ```sh
+                $ git stash pop
+                ```
+            * NOTA: Realiza un auto merge (sin conflictos)!!!
+            * Agregar y confirmar los cambios
+                ```sh
+                $ git commit -am "docs: actualizar estructura de la organización" 
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
