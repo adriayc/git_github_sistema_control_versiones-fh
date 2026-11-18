@@ -6,6 +6,10 @@
 4. Joker
 5. Harley Quinn
 6. Darkseid
+7. Bane
+8. Catwoman
+9. Deathstroke
+10. Bizarro
 
 # Notas
 

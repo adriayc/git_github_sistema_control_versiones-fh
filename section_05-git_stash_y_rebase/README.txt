@@ -137,3 +137,87 @@ GIT STASH Y REBASE
                 ```sh
                 $ git log --oneline --graph
                 ```
+        + Git stash: Avanzado
+            * Verifiques que `git stash` y `git status` esten limpios.
+            * Actualizar los villanos del archivo `villanos.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            * Actualizar nuevamente los villanos del archivo `villanos.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Actualizar nuevamente los villanos del archivo `villanos.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Actualizar nuevamente los villanos del archivo `villanos.md`.
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            * NOTA: Vemos una lista de stash (del último al mas antiguo).
+            * Mostrar la información detallade de un stash
+                ```sh
+                # En general
+                $ git show stash@{2}
+
+                # Más del stash
+                $ git stash show stash@{2}
+                ```
+            * Recuperar y conservar un cambio temporal específico
+                ```sh
+                $ git stash apply stash@{2}
+                ```
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash
+                ```
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            * Eliminar un cambio temporal específico
+                ```sh
+                $ git stash drop stash@{2}
+                ```
+            * Recuperar y conservar un cambio temporal específico
+                ```sh
+                $ git stash apply stash@{2}
+                ```
+            * Guardar los cambios temporales
+                ```sh
+                $ git stash -m "wip: agregar bane"
+                ```
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            * Mostrar la información detallade de un stash
+                ```sh
+                $ git show stash@{2}
+                ```
+            * Recuperar y eliminar el cambios termporales
+                ```sh
+                $ git stash pop
+                ```
+            * Borrar todos los guardados temporales
+                ```sh
+                $ git stash clear
+                ```
+            * Listar todos los cambios termporales
+                ```sh
+                $ git stash list
+                ```
+            

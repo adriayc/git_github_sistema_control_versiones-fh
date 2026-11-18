@@ -517,20 +517,51 @@ $ git stash push -u -m "<MESSAGE>"
 $ git stash list
 ```
 
-- Recuperar y eliminar el último cambio temporal
+- Recuperar y eliminar un cambio temporal
 
 ```sh
+# El último
 $ git stash pop
+
+# Uno específico
+$ git stash pop <SHASH_INDEX>
+$ git stash pop stash@{1}
 ```
 
-- Recuperar y conservar el último cambio temporal
+- Recuperar y conservar un cambio temporal
 
 ```sh
+# El último
 $ git stash apply
+
+# Uno específico
+$ git stash apply <SHASH_INDEX>
+$ git stash apply stash@{1}
 ```
 
-- Eliminar el último cambio temporal
+- Eliminar un cambios temporales
 
 ```sh
+# El último
 $ git stash drop
+
+# Uno específico
+$ git stash drop <SHASH_INDEX>
+$ git stash drop stash@{1}
+```
+
+- Borrar todos los cambios temporales
+
+```sh
+$ git stash clear
+```
+
+- Mostrar información detallade de un stash
+
+```sh
+# Más general
+$ git show stash@{2}
+
+# Más del stash
+$ git stash show stash@{2}
 ```
