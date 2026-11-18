@@ -220,4 +220,5 @@ GIT STASH Y REBASE
                 ```sh
                 $ git stash list
                 ```
-            
+        + Git rebase: Introducción al comando
+        

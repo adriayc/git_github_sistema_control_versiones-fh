@@ -71,6 +71,30 @@ En `v2.1.0`, los números suelen seguir **_versionado semántico_** _(Sematic Ve
 
 `git stash` sirve para guardar temporalmente cambios que aún no quieres confirmar y limpiar tu directorio de trabajo. Es útil cuando estás a mitad de una tarea y necesitas cambiar de rama, corregir un bug urgente o actualizar tu código sin hace un commit incompleto.
 
+## Git rebase
+
+`git rebase` sirve para mover o reaplicar los commits de tu rama actual sobre otra base, normalmente la versión más reciente de `main`. Su objetivo principal es mantener un historial lineal y limpio antes de fusionar o abrir un pull request.
+
+**_NOTAS:_**
+
+- Nunca hagas rebase de commits que ya compartiste con otros.
+- El rebase es para tu rama local, antes del push.
+- El merge es para lo que ya es público.
+
+## Git rebase interactivo
+
+El rebase interactivo `git rebase -i` permite revisar y modificar una serie de commits antes de aplicarlos: puedes cambiar mensajes, reordenarlos, unirlos, editar su contenido o eliminarlos. Es útil para limpiar una rama antes de hacer `push` o abrir un pull request.
+
+**Acciones disponibles:**
+
+- **pick** - Conservar el commit tal como está.
+- **reword** - Conserva los cambios, pero permite cambiar el mensaje.
+- **edit** - Pausa el rebase para modificar los archivos o dividir el commit.
+- **squash** - Une el commit con el anterior y permite editar el mensaje final.
+- **fixup** - Une el commit con el anterior y descarta su mensaje.
+- **drop** - Elimina el commit.
+- **exec** - Ejecuta un comando de terminal en ese punto.
+
 ## Git Commands
 
 ### Version
@@ -458,7 +482,7 @@ $ git branch -d <BRANCH-NAME>
 $ git branch -D <BRANCH-NAME>
 ```
 
-## Tag
+### Tag
 
 - Crear un tag (Etiqueta)
 
@@ -495,7 +519,7 @@ $ git tag -d <TAG_VERSION>
 $ git tag -d v1.0.0
 ```
 
-## Stash
+### Stash
 
 - Guardar temporalmente los cambios
 
