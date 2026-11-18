@@ -494,3 +494,43 @@ $ git show v1.0.0
 $ git tag -d <TAG_VERSION>
 $ git tag -d v1.0.0
 ```
+
+## Stash
+
+- Guardar temporalmente los cambios
+
+```sh
+# Solo archivos rastreados
+$ git stash
+
+# También agrega los archivos no rastreados (untracked file)
+$ git stash -u
+
+# Añadiendo un mensaje descriptivo
+$ git stash -u -m "<MESSAGE>"
+$ git stash push -u -m "<MESSAGE>"
+```
+
+- Listar todos los cambios termporales guardados
+
+```sh
+$ git stash list
+```
+
+- Recuperar y eliminar el último cambio temporal
+
+```sh
+$ git stash pop
+```
+
+- Recuperar y conservar el último cambio temporal
+
+```sh
+$ git stash apply
+```
+
+- Eliminar el último cambio temporal
+
+```sh
+$ git stash drop
+```
