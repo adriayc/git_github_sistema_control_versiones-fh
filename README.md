@@ -67,6 +67,10 @@ En `v2.1.0`, los números suelen seguir **_versionado semántico_** _(Sematic Ve
 - **1** - MINOR: nuevas funciones compantibles (funciones nuevas)
 - **0** - PATCH: correcciones de errores (bug fixes o correcciones pequeñas)
 
+## Git stash
+
+`git stash` sirve para guardar temporalmente cambios que aún no quieres confirmar y limpiar tu directorio de trabajo. Es útil cuando estás a mitad de una tarea y necesitas cambiar de rama, corregir un bug urgente o actualizar tu código sin hace un commit incompleto.
+
 ## Git Commands
 
 ### Version
