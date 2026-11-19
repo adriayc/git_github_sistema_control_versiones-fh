@@ -278,4 +278,53 @@ GIT STASH Y REBASE
                 ```sh
                 $ git branch -d nuevos-planes
                 ```
-        
+        + Git rebase: Actualizando ramas
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Abrir el modo interactivo de los últimos 2 commists (para editar, reordenar, fusionar [squash] o eliminar)
+                ```sh
+                $ git rebase -i HEAD~2
+                ```
+            * NOTA: Funciona solo si no exite modificaron working directory y staging area!!!
+            * Open window (nano)
+                ```nano
+                pick 6bfb41e # fix: title
+                pick 173375e # docs: ejecutar rebase interativo
+
+                # Commands:
+                # p, pick <commit> = use commit
+                # r, reword <commit> = use commit, but edit the commit message
+                ...
+                ```
+
+                > Reemplazamos `pick` por `s` (squash) del último commit - realiza un commit, pero lo integra en el commit anterior.
+                ```nano
+                pick 6bfb41e # fix: title
+                s 173375e # docs: ejecutar rebase interativo
+
+                # Commands:
+                # p, pick <commit> = use commit
+                ...
+                > CTRL + s (guardar) y CTRL + x (salir)
+                
+                > Open another window (nano) 
+                ```nano
+                # This is a combination of 2 commits.
+                # This is the 1st commit message:
+
+                fix: title
+
+                # This is the commit message #2:
+
+                docs: ejecutar rebase interativo
+                ...
+                ```
+                > NOTA: No modificamos los mensajes de commit, mantenemos tal como esta.
+                > CTRL + s (guardar) y CTRL + x (salir)
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * NOTA: Verficamos que el mensaje del 1st commit reemplazó a los commits. 

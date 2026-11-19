@@ -597,3 +597,17 @@ $ git stash show stash@{2}
 ```sh
 $ git rebase <BRANCH-NAME>
 ```
+
+- Abrir el modo interaactivo
+
+```sh
+$ git rebase -i HEAD~3
+
+# Aciones principales
+## pick   - conserva el commit tal como está
+## reword - Conserva los cambios, pero permite editar el mensaje
+## edit   - Pausa el rebase para modificar archivos o dividir el commit
+## squash - Une el commit con el anterior y permite escribir un mensaje nuevo
+## fixup  - Use los commit con el anterior y descarta su mensaje
+## drop   - elimina el commit
+```
