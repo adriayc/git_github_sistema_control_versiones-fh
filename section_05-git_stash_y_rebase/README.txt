@@ -327,4 +327,55 @@ GIT STASH Y REBASE
                 ```sh
                 $ git log --oneline --graph
                 ```
-            * NOTA: Verficamos que el mensaje del 1st commit reemplazó a los commits. 
+            * NOTA: Verficamos que el mensaje del 1st commit reemplazó a los commits.
+        + Rebase interactivo - Reword
+            * Abrir el modo interactivo de los últimos 4 commists (para editar, reordenar, fusionar [squash] o eliminar)
+                ```sh
+                $ git rebase -i HEAD~4
+                ```
+            * NOTA: Funciona solo si no exite modificaron working directory y staging area!!!
+            * Open window (nano)
+                ```nano
+                pick 67a5c81 # Rebase interactivo - Squash
+                pick 32a3bb9 # aac: commit#1
+                pick 4b6dc40 # aac: commit#2
+                pick f5dfd16 # aac: commit#3
+
+                # Commands:
+                # p, pick <commit> = use commit
+                # r, reword <commit> = use commit, but edit the commit message
+                ...
+                ```
+                
+                > Reemplazamos `pick` por `r` (reword) del último y antepenúltimo commit - usa el commit, pero edita el mensaje del commit.
+                ```nano
+                pick 67a5c81 # Rebase interactivo - Squash
+                r 32a3bb9 # aac: commit#1
+                pick 4b6dc40 # aac: commit#2
+                r f5dfd16 # aac: commit#3
+
+                # Commands:
+                ...
+                ```
+                > CTRL + s (guardar) y CTRL + x (salir)
+
+                > Open another window (nano) 
+                ```nano
+                aac: commit#1 updated
+                ...
+                ```
+                NOTA: Modificamos el mensaje del commit.
+                > CTRL + s (guardar) y CTRL + x (salir)
+                WARNING: Si sale del modo interactivo por error ejecuta `git rebase --continue` para continuar en ello.
+
+                > Open another window (nano) 
+                ```nano
+                aac: commit#3 updated
+                ...
+                ```
+                NOTA: Modificamos el mensaje del commit.
+                > CTRL + s (guardar) y CTRL + x (salir)
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```

@@ -611,3 +611,15 @@ $ git rebase -i HEAD~3
 ## fixup  - Use los commit con el anterior y descarta su mensaje
 ## drop   - elimina el commit
 ```
+
+- Continúa el proceso tras resolver un conflicto
+
+```sh
+$ git rebase --continue
+```
+
+- Cancelar el rebase y devuelve la rama a su estado anterior
+
+```sh
+$ git rebase --abort
+```
