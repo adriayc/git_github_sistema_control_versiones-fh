@@ -221,4 +221,61 @@ GIT STASH Y REBASE
                 $ git stash list
                 ```
         + Git rebase: Introducción al comando
+        + Git rebase: Actualizando ramas
+            * Crear y cambiarse a la nueva rama
+                ```sh
+                $ git switch -c nuevos-planes
+                ``` 
+            * Crear un nuevo archivo `control-mental.md` en directorio `planes/`.
+            * Agregar los cambios al staging area
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar plan de control mental"
+                ```
+            * Cambiar de rama
+                ```sh
+                $ git switch main
+                ```
+            * Crear un nuevo archivo `congelar-metropolis.md` en el directorio `planes/`.
+            * Agregar los cambios al staging area
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar plan de congelar metrópolis"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Cambiar de rama
+                ```sh
+                $ git switch nuevos-planes
+                ```
+            * Toma los commits de una rama y los vuelve a aplicar uno por uno encima de otra rama base
+                ```sh
+                # Aplica los commits de la rama actual encima de main
+                $ git rebase main
+                ```
+            * Cambiar de rama
+                ```sh
+                $ git switch main
+                ```
+            * Fusionar o integrar los cambios de una rama en otra
+                ```sh
+                $ git merge nuevos planes
+                ```
+            * NOTA: El merge es de tipo `Fast-forward`.
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Eliminar una rama
+                ```sh
+                $ git branch -d nuevos-planes
+                ```
         

@@ -589,3 +589,11 @@ $ git show stash@{2}
 # Más del stash
 $ git stash show stash@{2}
 ```
+
+### Rebase
+
+- Tomar los commits de una rama y los vuelve a aplicar uno por uno encima de otra rama
+
+```sh
+$ git rebase <BRANCH-NAME>
+```
