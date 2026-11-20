@@ -227,6 +227,12 @@ $ git reset <FILE>
 $ git reset
 ```
 
+- Deshacer el último commit (usa por defecto el modo --mixed)
+
+```sh
+$ git reset HEAD^
+```
+
 ### Restore
 
 - Eliminar los cambios del área de staging

@@ -379,3 +379,80 @@ GIT STASH Y REBASE
                 ```sh
                 $ git log --oneline --graph
                 ```
+        + Rebase interactivo - Edit
+            * Actualizamos el contenido del archivo `control-mental.md` del directorio `planes/`.
+            * Actualizamos el contenido del archivo `congelar-metropolis.md` del directorio `planes/`.
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "feat: actualizar planes de congelar y control"
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Abrir el modo interactivo de los últimos 4 commists (para editar, reordenar, fusionar [squash] o eliminar)
+                ```sh
+                $ git rebase -i HEAD~4
+                ```
+            * NOTA: Funciona solo si no exite modificaron working directory y staging area!!!
+            * Open window (nano)
+                ```nano
+                pick 2a12720 # Git rebase: Actualizando ramas
+                pick 0c32e71 # Rebase interactivo - Squash
+                pick bd3561a # Rebase interactivo - Reword
+                pick 3a38888 # feat: actualizar planes de congelar y control
+
+                # Commands:
+                # p, pick <commit> = use commit
+                # r, reword <commit> = use commit, but edit the commit message
+                ...
+                
+                > Reemplazamos `pick` por `e` (edit) del último commit - usa el commit, pero detiene para realizar modificaciones.
+                ```nano
+                pick 2a12720 # Git rebase: Actualizando ramas
+                pick 0c32e71 # Rebase interactivo - Squash
+                pick bd3561a # Rebase interactivo - Reword
+                e 3a38888 # feat: actualizar planes de congelar y control
+
+                # Commands:
+                ...
+                ```
+                > CTRL + s (guardar) y CTRL + x (salir) | Se detien y sale del rebase interactivo!!!
+            * Mostrar el estado de los cambios
+                ```sh
+                $ git status 
+                ```
+            * NOTA: Muestra `interactive rebase in progress; onto HASH_ID`
+            * Deshacer el último commit (usa por defecto el modo --mixed)
+                ```sh
+                $ git reset HEAD^
+                ```
+            * Agregar los cambios de un archivo al stagin area
+                ```sh
+                $ git add planes/congelar-metropolis.md
+                ```
+            * Mostrar el estado de los cambios (modo corto)
+                ```sh
+                $ git status -s
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "feat: agregar pasos para congelar metrópolis"
+                ```
+            * Agregar y guardar los cambios
+                ```sh
+                $ git commit -am "feat: agregar pasos para el plan de control mental"
+                ```
+            * Continúa el proceso tras resolver un conflicto
+                ```sh
+                $ git rebase --continue
+                ```
+            * Mostrar el estado de los cambios
+                ```sh
+                $ git status
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * NOTA: Muestra los 2 commits separados del anterior unico commit.
