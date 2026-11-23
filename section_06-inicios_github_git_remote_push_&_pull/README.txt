@@ -30,3 +30,43 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                             ```sh
                             $ ssh -T git@github.com
                             ```
+        + Git push: Crear y subir repositorio
+            * Descargar y agregar el repositorio
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Crear un nuevo repositorio en GitHub
+                + New repository (Click '+' > 'New respository')
+                    > General
+                        > Owner *       Repository name*
+                          xxxxxxx       legion-del-mal
+                        > Description: Este es el repositorio para conquitar el mundo
+                    > Configuration
+                        > Choose visibility*: [true] Public | Private
+                    Click 'Create repository'
+                + Dentro de mi repositorio `legion-del-mal`:
+                    - Configuración rápida (Quick setup)
+                        > [TRUE] HTTPS | SSH
+                    - Seleccionar la opción: empujar (push) un repositorio existe desde la línea de comando
+                        ```sh
+                        $ git remote add origin git@github.com:{{OWNER}}/{{REPOSITORY_NAME}}.git
+                        $ git branch -M main        # Opcional si nos encontramos en la rama `main`
+                        $ git push -u origin main   # Solo por única vez agregar la opción `-u origin`, luego lo obviamos
+                        ```
+                    - NOTA: Cuando ejecutamos `git push -u orin maste` nos solicita las credenciales de GitHub (en modo HTTPS):
+                    - Generamos el `password` para GitHub:
+                        + Generar nuevo token (Settings > Developer settings > Personal access token | Token (classic) > Generate new token > 'Generate new token (classic)')
+                            > New personal access token (classic)
+                                > Note: Dell XPS13 - Ubuntu-26.04 LTS
+                                > Expiration: No expiration                 # No es recomendado esta opción!!!
+                                > Select scopes: Seleccionar el scope o alcance de acceso para los token personales
+                                Click 'Generate token'
+                            > Dentro del `Personal access tokens (classic)`:
+                                > COPY your personal access token: `ghp_xxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
+                                NOTA: Copiar el `Personal aacess token` en un lugar seguro porque luego NO podra verlo nuevamente!!!
+                    - Ingresar el Username y Password (Es el Personal Access Token).
+            * Mostrar los repositorios remotos configurados
+                ```sh
+                $ git remote -v
+                ```

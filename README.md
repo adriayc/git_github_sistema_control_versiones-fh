@@ -646,3 +646,28 @@ Otras alternativas a GitHub:
 - Registrar incidentes (issues), asignar tareas y organizar el trabajo en proyectos o tableros.
 - Automatizar pruebas, complilaciones y despliegues con GitHub Actions.
 - Publicar versiones, documentación y releases de un proyecto.
+
+## Commands (relacionado a GitHub)
+
+### Remote
+
+- Vincular tu repositorio local con un remoto (asigna el alias `origin` para no tener que escribir la URL completa)
+
+```sh
+$ git remote add origin git@github.com:<OWNER>/<REPOSITORY_NAME>.git
+```
+
+- Mostrar los respositorios remotos configurados
+
+```sh
+$ git remote -v
+```
+
+### Push
+
+- Subir por primera vez tu rama local `main` al remoto `origin`
+
+```sh
+$ git push <BRANCH-NAME>
+$ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
+```
