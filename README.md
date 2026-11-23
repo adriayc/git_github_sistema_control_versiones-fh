@@ -629,3 +629,20 @@ $ git rebase --continue
 ```sh
 $ git rebase --abort
 ```
+
+## GitHub
+
+GitHub es una plataforma en la nube para almacenar, compartir y colaborar en proyectos de sofware. Está construida sobre Git y permite gestionar el ciclo completo de desarrollo: planificar tareas, escribir código, revisar cambios, probar, desplegar y mantener aplicaciones.
+
+Otras alternativas a GitHub:
+
+- GitLab
+- Gitbucket
+
+### Qué permite hacer
+
+- Guardar repositorios remotos de código, de modo que puedes acceder a ellos desde cualquier requipo y recuperar versiones anteriores.
+- Colaborar con otras personas mediante ramas, pull, requests, revisiones de código y comentarios.
+- Registrar incidentes (issues), asignar tareas y organizar el trabajo en proyectos o tableros.
+- Automatizar pruebas, complilaciones y despliegues con GitHub Actions.
+- Publicar versiones, documentación y releases de un proyecto.
