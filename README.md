@@ -143,7 +143,7 @@ $ git config --global core.editor "nano" # Recomendado!!!
 $ git config --global core.editor "vi"
 $ git config --global core.editor "code --wait" # VSCode
 
-# Ingrear al text editor (NANO)
+# Ingresar al text editor (NANO) de las configuraciones
 $ git config --global -e
 ## NANO:
 ### * CTRL + S - guardar cabios
