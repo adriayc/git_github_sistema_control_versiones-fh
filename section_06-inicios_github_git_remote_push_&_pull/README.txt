@@ -91,3 +91,32 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                             > Authorize GitHub CLI
                                 Click 'Authorize github'
                 ```
+        + GitHub: Tags
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Subir los tags a GitHub
+                ```sh
+                $ git push --tags
+                ```
+            * Verificar los `Tags en GitHub` (Code > Releases > Tags)
+                > Muestra: Lista de Tags, Fecha, HASH (Commit asociados), Descarga del código, etc.
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Copiar el HASH del primer commit
+            * Crear un tag
+                ```sh
+                $ git tag -a v0.0.1 c167d23 -m "Versión v0.0.1"
+                ```
+            * Mostrar los tags
+                ```sh
+                $ git tag
+                ```
+            * Subit un tag en específico
+                ```sh
+                $ git push origin v0.0.1
+                ```
+            * Verificar los `Tags en GitHub` (Code > Releases > Tags)

@@ -672,6 +672,16 @@ $ git push <BRANCH-NAME>
 $ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
 ```
 
+- Subir tags
+
+```sh
+# Todos los tags
+$ git push --tags
+
+# Un tag en particular
+$ git push origin v0.0.1
+```
+
 ## GitHub CLI
 
 GitHub CLI es la herramienta oficial de línea de comandos de GitHub, conocido como `gh`. Permite usar funciones de GitHub - repositorios, issues, pull requests, Actions y realeases - directamente desde la temrinal, sin abrir el navegador.
