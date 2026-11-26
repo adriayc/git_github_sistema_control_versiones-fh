@@ -647,6 +647,10 @@ Otras alternativas a GitHub:
 - Automatizar pruebas, complilaciones y despliegues con GitHub Actions.
 - Publicar versiones, documentación y releases de un proyecto.
 
+### Release tags
+
+Un release tag es un tag de Git usado para marcar una versión publicable de tu proyecto, por ejemplo `v1.0.0`. En GitHub, ese tag puede convertirse en un `Release`: una página pública con notas de versión, fecha y, si corresponde, archivos descargables.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote

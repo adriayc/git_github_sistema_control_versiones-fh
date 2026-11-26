@@ -120,3 +120,61 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 $ git push origin v0.0.1
                 ```
             * Verificar los `Tags en GitHub` (Code > Releases > Tags)
+        + GitHub: Release Tags
+            * Los `Release Tags` son propio de GitHub
+            * Crear un release (Code > Releases > Releases > 'Create a new realease') o selecionar un tag (Ejemplo: v0.0.1) dentro del tag haga click 'Create release from tag':
+                > New release
+                    > Tag: v0.0.1
+                    > Release title: Primera versión de nuestra Legión del Mal
+                    > Release notes:
+                    Write | Previow
+                    ```markdown
+                    ## Versión 0.0.1
+
+                    Notas de la actualización
+
+                    - Primer commit
+                    - README.md agregado
+
+                    {{ARRASTRAR UNA IMAGE}}
+                    ```
+                    > Past, drop, or click to add files (Opcional: si necesitamos agrega archvios, imagenes, etc)
+                    > Attach binaries by dropping them here or selection them. (Agremos un PDF como binario)
+                    > Release label
+                        > None (como un release) | [TRUE] Pre-relase (como un pre-release) 
+                Click 'Publish release'
+            * Verificar los releases (Code > Releases > Releases)
+            * Crear un release a partir de un tag selecionar (Ejemplo: v1.0.0) dentro del tag haga click 'Create release from tag':
+                > New release
+                    > Tag: v1.0.0 - Listo para implementar
+                    > Release title: Versión v1.0.0
+                    > Release notes
+                        > Previous tag: Auto        Click 'Generate release notes'
+                        > Write | Preview
+                        ```markdown
+                        ## Versión v1.0.0
+
+                        **Negrita**
+                        *Cursiva*
+                        `const a = 100;`
+
+                        - [] tarea
+                        - [x] hecha
+
+                        | Comando | Qué hace |
+                        |---------|----------|
+                        | add     | agregar  |
+                        | commit  | guardar  |
+
+                        ```ts
+                        const suma = (a, b) => a + b;
+                        console.log(suma(2, 3));
+                        ```
+
+                        ### Release notes
+                        {{SE GENERA UN RELEASE NOTES}}
+                        ```
+                    > Release label
+                        > None
+                Click 'Publish release'
+            * Verificar los releases (Code > Releases > Releases)
