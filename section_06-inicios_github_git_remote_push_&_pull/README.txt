@@ -70,3 +70,24 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 ```sh
                 $ git remote -v
                 ```
+        + GitHub CLI - Línea de comandos
+            * Abrir GitHub CLI (URL: https://cli.github.com/)
+                > Instalamos según nuestro `Operating System`:
+                    > Install on Debian/Ubuntu | Click 'Install'
+            * Verficar la version GitHub CLI
+                ```sh
+                $ gh --version
+                ```
+            * Auntenticar con GitHub CLI
+                ```sh
+                $ gh auth login
+                    ? Where do you use GitHub? GitHub.com
+                    ? How would you like to authenticate GitHub CLI? Login with a web browser
+                    ? What is your preferred protocol for Git operations on this host? HTTPS
+                    ? Authenticate Git with your GitHub credentials? (Y/n) y
+                        > Se abré al browser y solita que ingrese el CODE (Copiar code de la terminal)
+                            > Authorize your divice
+                                - Copia y pegue el CODE que muestra en la terminal.
+                            > Authorize GitHub CLI
+                                Click 'Authorize github'
+                ```
