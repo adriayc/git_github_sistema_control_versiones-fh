@@ -178,3 +178,48 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                         > None
                 Click 'Publish release'
             * Verificar los releases (Code > Releases > Releases)
+        + Perfiles de GitHub
+            * Profle (Click 'Profile picture' > Profile)
+                - Establecer estado (Click 'Status icon')
+                    > Edit status
+                        > What's happening
+                            [Select Icon] [Working from home]
+                        > [False] Busy
+                        > Expitation: In 30 minutes
+                        > Visible to: Everyone
+                        Click 'Set status'
+                - Cambiar tu avatar (Click 'Dentro tu avatar' > Profile picture | 'Edit' > Upload a photo...)
+                - Actualizar el 'Perfil publico'
+                    > Public profile
+                        > Name: Adriano Ayala
+                        > Public email: {{EMAIL}}
+                        > Bio: {{BIO}}
+                        > Location: {{LOCATION}}
+                            > [TRUE] Display current local time
+                                > Time zone: (GMT-04:00) La Paz
+                        Click 'Update profile'
+                - Retornar al 'Profile'
+                - Personaliza tus pines (Click 'Customize your pins')
+                    + Seleccionar los repositorio más importantes a mostrar en su perfil (se recomienda 2 o 3 repositorios)
+                - Cuadro de contribuciones (.... contributions in the last year)
+                    + Es relevante para reclutadores o personas revisan tu perfil.
+                    + Mientras más VERDE significa más commits o contribuciones se hizo. 
+                - Copiar el 'username' y crear un nuevo repositorio (Click '+' | 'New respository')
+                    > Crear a new respository
+                        > General
+                            > Owner*            Respository name*
+                              {{USERNAME}}  /   {{USERNAME}}
+                            > Description: {{DECRIPTION}}
+                        > Configuration
+                            > Choose visibility*: Public
+                            > Add README:         On
+                        Click 'Create repository'
+                - Regresar el 'Profile' (Click 'Visit profile')
+                - Editar el README de su repository {{USERNAME}} (Click 'Edit icon')
+                    + Actualizar el contenido markdown del README.md
+                    + Confirmar combios (Click 'Commit changes...')
+                        > Commit changes
+                            > Commit message: `docs: update README.md`
+                            > Commit directly to the main branch
+                            Click 'Commit changes' 
+                
