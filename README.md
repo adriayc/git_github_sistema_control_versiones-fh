@@ -169,6 +169,12 @@ $ git config --global init.defaultBranch main
 $ git config core.autocrlf true
 ```
 
+- Configurar para que `git pull` solo actualize la rama mediante fast-forward
+
+```sh
+$ git config --global pull.ff only
+```
+
 ### init
 
 - Inicializar el repositorio

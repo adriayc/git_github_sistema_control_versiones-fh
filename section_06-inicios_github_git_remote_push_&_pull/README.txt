@@ -282,4 +282,12 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
             * Mostrar la lista de commits en GitHub (Code > Commit)
                 > [COMMMIT MESSAGE]
                   [<USERNAME> commited on <DATE>]                   [HASH - View commit details]
-        
+        + Warning: Pulling without reconcile strategy
+            * Configurar para que `git pull` solo actualize la rama mediante fast-forward
+                ```sh
+                $ git config --global pull.ff only
+                ```
+            * Abrir el archivo de configuración en un text editor
+                ```sh
+                $ git config --global -e
+                ```
