@@ -291,3 +291,20 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 ```sh
                 $ git config --global -e
                 ```
+        + Git clone: Clonar un repositorio
+            * Eliminar completamente el repositorio!!!
+            * Abre el repositorio en GitHub (GitHub > Code)
+                - Copiar la URL del repositorio para clonar (Click '<> Code')
+                    > Local
+                        > Clone
+                            > HTTPS | SSH | GitHub CLI: HTTPS
+                            > COPY URL!!!
+            * Clonar el respositorio (De GitHub en Local)
+                ```sh
+                $ git clone https://github.com/adriayc/legion-del-mal.git
+                $ git clone https://github.com/adriayc/legion-del-mal.git 04-legion-del-mal
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```

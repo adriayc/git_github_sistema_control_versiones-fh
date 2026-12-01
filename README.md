@@ -720,6 +720,17 @@ $ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
 $ git pull
 ```
 
+### Clone
+
+- Clonar un repositorio remoto en local
+
+```sh
+$ git clone <REPOSITORY-URL>
+
+# En una carpeta específica
+$ git clone <REPOSITORY-URL> <FOLDER-NAME>
+```
+
 ## GitHub CLI
 
 GitHub CLI es la herramienta oficial de línea de comandos de GitHub, conocido como `gh`. Permite usar funciones de GitHub - repositorios, issues, pull requests, Actions y realeases - directamente desde la temrinal, sin abrir el navegador.
