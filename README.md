@@ -705,6 +705,15 @@ $ git push --tags
 $ git push origin v0.0.1
 ```
 
+### Pull
+
+- Descargar los cambios recientes desde el remoto
+
+```sh
+$ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
+$ git pull
+```
+
 ## GitHub CLI
 
 GitHub CLI es la herramienta oficial de línea de comandos de GitHub, conocido como `gh`. Permite usar funciones de GitHub - repositorios, issues, pull requests, Actions y realeases - directamente desde la temrinal, sin abrir el navegador.

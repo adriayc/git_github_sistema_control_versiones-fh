@@ -252,4 +252,34 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                         > commit message: `docs: agregar cache en badge LICENSE`
                         > Commit diretly to the main branch
                         Click 'Commit changes'
+        + Git pull: Obtener cambios del remoto
+            * Muestra los repositorio remotos configurador
+                ```sh
+                $ git remote -v
+                ````
+            * Muestra el estado actual del repositorio
+                ```sh
+                # Formato largo
+                $ git status
+
+                # Formato corto
+                $ git status -s
+                ```
+            * Descargar los cambios recientes desde el remoto
+                ```sh
+                $ git pull
+
+                $ git pull origin <BRANCH-NAME>
+                ```
+            * Confirmar cambios mediante el `Source Control` de VSCode (View > Source Control o CTRL + SHIFT + P -> `> source control" Focus on Changes View`)
+                > Source Control
+                    > Changes
+                        > [File list]     Icons: [Open File] [Discard changes] [Stage changes]
+                    `fix: corregir typo en el badge de versión en README.md` or [Generate Commit Message]
+                    Click 'Commit'
+                    Click 'Sync Changes'    (subir los cambios al remoto `git push`)
+            * Revisar los cambios en el remoto (GitHub)
+            * Mostrar la lista de commits en GitHub (Code > Commit)
+                > [COMMMIT MESSAGE]
+                  [<USERNAME> commited on <DATE>]                   [HASH - View commit details]
         
