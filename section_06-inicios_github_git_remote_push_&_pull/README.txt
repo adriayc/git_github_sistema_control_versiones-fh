@@ -222,4 +222,34 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                             > Commit message: `docs: update README.md`
                             > Commit directly to the main branch
                             Click 'Commit changes' 
-                
+        + Shield.io - Imágenes dinámicas
+            * Crear el archivo `LICENSE` dentro del repositorio
+                - Copiar y Pegar la licencia MIT.
+                - Agregar los cambios al staging area
+                    ```sh
+                    $ git add .
+                    ```
+                - Guardar los cambios
+                    ```sh
+                    $ git commit -m "docs: agregar LICENSE"
+                    ```
+                - Subir los cambios al remoto
+                    ```sh
+                    $ git push
+                    ```
+                - Licencia MIT (Code > About | MIT license)
+            * Etiquetas (Shields.io)
+                - Actualizar el archivo `README.md` desde GitHub.
+                - Agregar imágenes, flats y badges diñamicos al inicio del archivo `README.md`.
+                - Confirmar cambios en GitHub
+                    > Commit changes
+                        > commit message: `docs: agregar shields.io badges`
+                        > Commit diretly to the main branch
+                        Click 'Commit changes'
+                - Forzar la actualización el contenido de los badges, agregamos el parametro al final de la URL `&cacheSeconds=60`.
+                - Confirmar cambios en GitHub
+                    > Commit changes
+                        > commit message: `docs: agregar cache en badge LICENSE`
+                        > Commit diretly to the main branch
+                        Click 'Commit changes'
+        

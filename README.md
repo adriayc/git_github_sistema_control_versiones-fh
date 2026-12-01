@@ -651,6 +651,25 @@ Otras alternativas a GitHub:
 
 Un release tag es un tag de Git usado para marcar una versión publicable de tu proyecto, por ejemplo `v1.0.0`. En GitHub, ese tag puede convertirse en un `Release`: una página pública con notas de versión, fecha y, si corresponde, archivos descargables.
 
+### LICENSE
+
+En el contexto de Git y plataformas como GitHub o GitLab, el archivo `LICENSE` (o LICENSE.md/ LICENSE.txt) es un documento de texto plano ubicado en la raíz del repositorio que define los términos legales bajo los cuales otras personas pueden usar, modificar y distribuir tu código.
+
+Si un repositorio público no tiene un archivo LICENSE, aplican las leyes de derecho de autor por defecto ("todos los derechos reservados"): otros pueden ver él código, pero legalmente no tiene permiso para copiarlo ni usarlo.
+
+#### Licencias más comunes
+
+| **Licencia**        | **Tipo**        | **¿Qué permite?**                                                     | **Condición principal**                                                                               |
+| :------------------ | :-------------- | :-------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------- |
+| **_MIT_**           | Permisiva       | Uso comercial, modificacion, distribución y uso privado.              | Conserva el aviso de copyright y la licencia original.                                                |
+| **_Apache 2.0_**    | Permisiva       | Igual que MIT, pero incluye concesión expresa de derechos de patentes | Conserva el aviso de copyright e indicar cambios realiazados.                                         |
+| **_GPL v3_**        | Copyleft        | uso comercial, modificación y distribución.                           | Cualquier proyecto derivado que se distribuya debe usar la misma licencia y liberar su código fuente. |
+| **_Unlicense CCO_** | Dominio público | Cualquier uso sin restricciones.                                      | Ninguna (renuncia a los derechos de autor).                                                           |
+
+### Badges o Etiquetas de Shields.io
+
+Las badges o etiquestas de Shields.io son pequeñas imágenes que meustras en el `README.md` de GitHub para comunicar información rápida: versión, licencia, estado de pruebas, lenguaje, frameworks o enlaces. Shields.io genera esas imágenes, normalmente en SVG, para incluirlas en archivos Markdown.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
