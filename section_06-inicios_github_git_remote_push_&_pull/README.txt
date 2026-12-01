@@ -340,3 +340,42 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 `git merge --no-ff`
               or
                 `git rebase`
+        + Git pull rebase
+            * Configurar para que `git pull` use rebase por defecto (otra configuración de `git pull`)
+                ```sh
+                $ git config --global pull.rebase true
+                ```
+            * Abrir el archivo de configuración en un text editor
+                ```sh
+                $ git config --global -e
+                ```
+            * NOTA: Borrar `ff = only` de las configuraciones de git!!! - CTRL + s y CTRL + x (Guardar y salir)
+            * Descargar los cambios del remoto
+                ```sh
+                $ git pull
+                ```
+            * WARNING: Resolve all conflicts manually, mark them as resolved with "git add/rm <conflicted_files>", then run "git rebase --continue".
+            * NOTA: Resolver los conflictos manualmente de los archivos del repositorio.
+                - Actualizamos el texto `# 🦹‍♂️ La Legión del Mal - Desde Remoto y Local`
+            * Agregar los cambios al staging area
+                ```sh
+                $ git add .
+                ```
+            * Guardar los cambios
+                ```sh
+                $ git commit -m "fix: solventar conflicto entre origin y local"
+                ```
+            * Continuar el proceso tras resolver el conflicto
+                ```sh
+                $ git rebase --continue
+                ```
+            * Subir los cambios al remoto
+                ```sh
+                $ git push
+                ```
+            * Revisar los cambios en el repositorio remoto
+            * Descargar los cambios del remoto
+                ```sh
+                $ git pull
+                ```
+        

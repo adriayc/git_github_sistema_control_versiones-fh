@@ -175,6 +175,12 @@ $ git config core.autocrlf true
 $ git config --global pull.ff only
 ```
 
+- Configurar para que `git pull` use rebase por defecto
+
+```sh
+$ git config --global pull.rebase true
+```
+
 ### init
 
 - Inicializar el repositorio
