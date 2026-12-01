@@ -308,3 +308,35 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 ```sh
                 $ git log --oneline --graph
                 ```
+        + GitHub + Git: Causar conflictos de FF (Fast-Forward)
+            * GitHub (Remoto)
+                - Abrir y Editar el archivo `README.md` del repositorio
+                    + Actualizar el texto `# 🦹‍♂️ La Legión del Mal` por `# 🦹‍♂️ La Legión del Mal - Desde Remoto`
+                - Confirmar cambios (Click 'Commit changes...')
+                    > Commit changes
+                        > Commit message: `fix: actualizar README.md con repo remoto`
+                        > Commit directly to the `main` branch
+                        Click 'Commit changes'
+            * Git (Local)
+                - Abrir y actualizar el archivo `README.md` del repositorio
+                    + Actualizar el texto `# 🦹‍♂️ La Legión del Mal` por `# 🦹‍♂️ La Legión del Mal - Desde Local` (Misma línea actualizada en remoto!!!)
+                - Agregar los cambios al stagin area
+                    ```sh
+                    $ git add .
+                    ```
+                - Confirmar los cambios
+                    ```sh
+                    $ git commit -m "fix: actualizar README local"
+                    ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Descargar los cambios del remoto
+                ```sh
+                $ git pull
+                ```
+            * WARNING: Diverging branches can't be fast-forwarded, you need to either: 
+                `git merge --no-ff`
+              or
+                `git rebase`
