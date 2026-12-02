@@ -44,3 +44,54 @@ GITHUB BÁSICO
                     + Modificar al archivo `README.md`
                     + Guardar los cambios usando `Source Control`
                 - Muestra el historial de los cambios de los commits y users (b)
+        + Markdown en GitHub
+            * Crear nuevo archivo (Code > Add file | `+ Create new file`)
+                > {{REPOSITORY-NAME}} / notas.md   in `main`
+                    > Edit | Preview
+                    ```markdown
+                    # Título 1
+                    ## Título 2
+                    ### Título 3
+                    #### Título 4
+                    ##### Título 5
+                    ###### Título 6
+
+                    **negrita** Texto en negrita.
+
+                    *cursiva* Texto en cursiva.
+
+                    ~~tachado~~ Texto tachado.
+
+                    `código` Código en línea dentro de una frase.
+
+                    - item 1
+                    - item 2
+                    - item 3
+                    - item 4
+
+                    - [] tarea
+                    - [x] hecha
+
+                    1. item
+                    2. item
+                    3. item
+                    4. item
+
+                    :rocket @usuario #12 Emoji por código, mención a persona y enlace a un isssue/PR
+
+                    ```js
+                    const suma = (a, b) => a + b;
+                    console.log(suma(2, 3));
+                    ```
+
+                    > [!NOTE]
+                    > Información útil para el lector.
+
+                    > [!WARNING]
+                    > Algo que requiere atención.
+                    ```
+                Click 'Commit changes...'
+                    > Commit changes
+                        > Commit message: feat: crear notas de markdown
+                        > Commit directly to the main branch
+                        Click 'Commit changes'
