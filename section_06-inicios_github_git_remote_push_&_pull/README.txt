@@ -378,4 +378,45 @@ INICIOS EN GITHUB, GIT REMORE, PUSH & PULL
                 ```sh
                 $ git pull
                 ```
+        + Tarea: Resolver conflicto con rebase
+            * Actualizar el archivo `README.md` del repositorio desde GitHub
+                - Reemplazamos `## ¿Quiénes somos?` por `## ¿Quiénes somos? - Remoto`. 
+                - Confirmar cambios (Click 'Commit changes...')
+                    > Commit changes
+                        > Commit message: `docs: actualizar quienes somos remoto`
+                        > Commit directly to the `main` branch
+                        Click 'Commit changes'
+            * Actualizar el archivo `README.md` del repositorio Local
+                - Reemplazamos `## ¿Quiénes somos?` por `## ¿Quiénes somos? - Local`.
+                - Agregar y guardar los cambios
+                    ```sh
+                    $ git commit -am "docs: agregar quieres somos local"
+                    ```
+            * Tomar los commits de una rama y los vuelve a aplicar uno por uno encima de otra rama
+                ```sh
+                $ git rebase origin/main
+                ```
+            * WARNING: Resolve all conflicts manually, mark then as resolved with "git add/rm <conflicted_files>", then run "git rebase --continue".
+            * Resolver el conflicto manualmente del repositorio.
+            * Agregar y confimar cambios
+                ```sh
+                $ git commit -am "docs: solventar conflicto"
+                ```
+            * Continuar el proceso tras resolver el conflicto
+                ```sh
+                $ git rebase --continue
+                ```
+            * Subir los cambios al remoto
+                ```sh
+                $ git push
+                ```
+            * NOTA: Forma correcta de trabajar:
+                1. Descargar los cambios del remoto
+                    ```sh
+                    $ git pull
+                    ``` 
+                2. Crear un nueva rama
+                    ```sh
+                    $ git switch -c new-branch
+                    ```
         
