@@ -95,3 +95,75 @@ GITHUB BÁSICO
                         > Commit message: feat: crear notas de markdown
                         > Commit directly to the main branch
                         Click 'Commit changes'
+        + Pull Request - Desde GitHub
+            * Actualizamos el archivo `README.md`
+                - Reemplazamos el texto `# 🦹‍♂️ La Legión del Mal - Desde Remoto` por `# 🦹‍♂️ La Legión del Mal`
+                    > Commit changes...
+                        > Commit messages
+                            > Commmit message: `fix: actualizar título`
+                            > Create a new branch for this commit and start a pull request
+                                > adriayc-patch-1                   # Nombre de la rama
+                            Click 'Propose changes'
+                            NOTA: automáticamente abre el `pull request`!!!
+                - Open a pull request
+                    > base: main  <-  compare: adriayc-patch-1
+                        > Add a title *: `fix: actualizar título`           # Mantener o actualizar el título
+                        > Add a description:                                # Agregar descripción en markdown
+                          ```markdown
+                          ## Cambios propuestos
+                          ```
+                        NOTA: También puede configurar `Reviewers`, `Assignees`, `Labels`, `Projects` y `Milestone`...
+                        Click 'Crear pull request'
+
+            * Pull requests (Repository > Pull requests)
+                - Seleccioanar el `pull request`
+                    + Título con su identificador de pull request
+                    + Cambios propuestos del pull request
+                        * Agrega un comentario en una línea de código (Optional).
+                            > Add a comment on line L11
+                                > Write | Preview
+                                ```markdown
+                                Le falto algo
+                                ```
+                                NOTA: El comentario notificará al user del pull request!!!
+                                Click 'Start a review'
+                    Click 'Merge pull request'
+                        > Commit message: Merge pull request #1 from adriayc/adriayc-patch-1            # Dejar el por defecto o puede modificarlo
+                        > Extended description: `fix: actualizar título`                                # Dejar el por defecto o puede modificarlo
+                        Click 'Confirm merge'
+                - NOTA: Después de aceptar el PR se recomienda eliminar la rama `Click 'Delete branch'`.
+            * Verificar los cambios del PR en el repositorio local (Antes del PR)
+                - Descargamos los últimos cambios del remoto
+                    ```sh
+                    $ git pull
+                    ```
+                - Copiar el nombre de la rama del pull request (Remoto).
+                - Crear una rama
+                    ```sh
+                    # Crear a partir de la rama del pull request
+                    $ git switch -c adriayc-patch-1
+                    ```
+                - Mostrar el historial de cambios
+                    ```sh
+                    $ git log --oneline --graph
+                    ```
+                - Usar `Source Control` para verificar las modificaciones del PR.
+            * Verificar los cambios el PR en el repositorio local (Después del PR)
+                - Cambiar de rama
+                    ```sh
+                    $ git switch main
+                    ```
+                - Descargar los cambios del remoto
+                    ```sh
+                    $ git pull
+                    ```
+                - Mostrar el historial de cambios
+                    ```sh
+                    $ git log --oneline --graph
+                    ```
+                - Borrar una rama
+                    ```sh
+                    # Borrar la rama local creada a partir el PR
+                    $ git branch -d adriayc-patch-1
+                    ```
+        
