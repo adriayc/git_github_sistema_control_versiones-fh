@@ -822,7 +822,7 @@ $ git push origin v0.0.1
 
 ### Pull
 
-- Descargar los cambios recientes desde el remoto
+- Descargar los cambios recientes desde el remoto (integra inmediatamente en tu rama actual)
 
 ```sh
 $ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
@@ -838,6 +838,14 @@ $ git clone <REPOSITORY-URL>
 
 # En una carpeta específica
 $ git clone <REPOSITORY-URL> <FOLDER-NAME>
+```
+
+### Fetch
+
+- Descarga los cambios nuevos del remoto al local (sin tocar tu rama ni tus archivos)
+
+```sh
+$ git fetch
 ```
 
 ## GitHub CLI

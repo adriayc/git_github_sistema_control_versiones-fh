@@ -166,4 +166,56 @@ GITHUB BÁSICO
                     # Borrar la rama local creada a partir el PR
                     $ git branch -d adriayc-patch-1
                     ```
-        
+        + Git fetch: Actualizar referencias
+            * Seleccionar el respositorio `legion-del-mal` remoto (GitHub)
+                - Crear un nuevo archivo en el directorio `miembros` (Code > Add file | + Create new file)
+                    > legion-del-mal / miembros / {{flash-reverso.md}} in main
+                        > Edit | Preview
+                            ```markdown
+                            ## Historia de Flash
+                            ```
+                            Click 'Commit changes...'
+                                > Commit changes
+                                    > Commit message: `docs: create flash-reverso.md`
+                                    > Commit directly to the main branch
+                                    Click 'Commit changes'
+                - Seleccionar el archivo `flash-reverso.md`
+                    + Editar este archivo (FILE > Edit this file)
+                        > legion-del-mal / miembros / {{flash-reverso.yml}} in main
+                            > Edit | Preview
+                                ```markdown
+                                personaje:
+                                    "flash reverso'
+                                historia:
+                                ```
+                                Click 'Commit changes...'
+                                    > Commit changes
+                                        > Commit message: `docs: update and rename flash-reverso.md to flash-reverso.yml
+                                        > Commit directly to the main branch
+                                        Click 'Commit changes'
+                - Eliminar el archivo `flash reverso.yml`
+                    + Selecionar el archivo `flash-reverso.yml`
+                        * Eliminar el archivo (FILE > ... > Delete file)
+                            Click 'Commit changes...'
+                                > Commit changes
+                                    > Commit message: `github: delete miembros/flash-reverso.yml`
+                                    > Commit directly to the main branch
+                                    Click 'Commit changes'
+                - Verficar el historial de commits (Code > {{NUMBERS}} commits)
+            * Descargar los cambios más recientes (commits, ramas y etiquetas) desde el remoto al local (sin modificar tus archivos ni tu rama actual)
+                ```sh
+                $ git fetch
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            * Descarga los cambios del remoto al local  (integra inmediatamente en tu rama actual)
+                ```sh
+                $ git pull
+                ```
+            * Mostrar el historial de cambios
+                ```sh
+                $ git log --oneline --graph
+                ```
+            
