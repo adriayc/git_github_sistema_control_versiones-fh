@@ -30,3 +30,17 @@ GITHUB BÁSICO
                         * Muestra otros menús (Watch, Fork, Star)
                     + Issues - son notas o registros dentro de un repositiro que sirve para reportar errores, proponer mejoras, organizar tareas y debatir ideas sobre un proyecto.
                     + Pull requests - es una propuesta para integrar cambios de código de una rama o bifurcación (fork) hacia otra rama principal del proyecto.
+        + Tips y trucos: Interfaz de GitHub - Parte 2
+            * Menú de un repositorio
+                - Actions - es la plataforma de integración y desplieque continuos (CI/CD) y automatización integrada en GitHub que permite ejecutar flujos de trabajo (workflows) automáticamente cuando ocurren eventos en tu repositorio.
+                - Security and quality - es la sección y conjunto de herramientas integradas para detectar vulnerabilidades, proteger secretos y dependencias, y medir o mejorar la calidad del código.
+                - Insights - son paneles de métricas y gráficos que muestran cómo avanza tu código, quién colabora y qué pasa en tus repositorios o proyectos.
+                - Settings - son el panel de control desde donde adminstras cómo funciona, se comporta, se protege y se comparte ese proyecto especifico.
+            * Mostrar atajos (Shortcuts)
+                - Mostrar los atajos del Dashboard (SHIFT + ?)
+                - Ir al Dashboard (G + D)
+                - Ir a tus issues de forma general o de tu repositorio (G + I)
+                - Abrir VSCode en tu repositorio (.)
+                    + Modificar al archivo `README.md`
+                    + Guardar los cambios usando `Source Control`
+                - Muestra el historial de los cambios de los commits y users (b)
