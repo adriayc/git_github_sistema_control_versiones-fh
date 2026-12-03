@@ -219,4 +219,30 @@ GITHUB BÁSICO
                 $ git log --oneline --graph
                 ```
         + GitHub: Flujo de trabajo
-        
+        + Bonus: No confíes en commits no verificados
+            * Selecionar un repositorio de GitHub
+                - Mostrar el listando de commits (Code > {{NUMBER}} commits)
+                    + El commit o cambio del user se encuenta `Verified`.
+                    WARNING: No confiar en user no verificados o en user ajenos a nuestro equipo!!!
+            * Optional: Realizar un TEST con user desconocidos o no veficados (NO REALIZE ESTOS CONFIGURACIONES!!!)
+                - Buscar un repositorio `facebook` de forma general en GitHub (GitHub > Type / to search > Users)
+                    + Seleccionar un user y, copiar el email y name (email: user@mail.com y name: Full Name)
+                - Abrir el text editor de las configuraciones
+                    ```sh
+                    $ git config --global -e
+                    ```
+                - NOTA: actualizar el email y name; con los datos del user buscado en GitHUb
+            * Actualizamos el archivo `README.md` con el nuevo usuario no verificado en Local
+            * Confirmar los cambios con el `Source Control` de VSCode
+                > Message: `docs: agregar hola mundo`
+                Click 'Commit'
+                Click 'Sync Changes'            # Subir los cambios a GitHub
+            * Verificar los commits en el repositorio remoto 
+                - Verificamos que un nuevo contribuidor (Code > Contributors)
+                    + Seleccionar el contribuidor y verificamos que existe ese user (Parece ser un user confiable pero NO lo es!!!)
+                - Seleccionar el archivo `README.md`
+                    + Usamos el  shortcup: `b` (muestra el historial de cambios del archivo)
+                    + Verificamos el user no verficado hizo un cambio en el `README.md`
+            * Mostrar el historial de commits en GitHub (Code > {{NUMBER}} commits)
+                - Verificamos que el cambio lo hizo un user no verificado!!!
+            NOTA: No confiar en los commits de usuarios no verificaos o desconocidos al equipo!!!
