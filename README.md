@@ -785,6 +785,20 @@ console.log(suma(2, 3));
 
 También existen [!TIP], [!IMPORTANT] y [!CAUTION].
 
+### GitHub Flow
+
+El flujo de trabajo de GitHub (GitHub Flow) es un método ligero basado en ramas para colaborar en código, revisar cambios y desplegar con frecuencia manteniendo la rama pricipal `main` siempre estable.
+
+#### Pasos del GitHub flow
+
+1. **Crear una rama** desde `main` para una funcionalidad o correción.
+2. **Haz cambios** en esa rama.
+3. **Haz commmits** y súbelos a GitHub.
+4. **Abre un pull request (PR)** para proponer que tus cambios se integren en `main`.
+5. **Recibe revisión y comentarios;** realiza ajustes si son necesarios.
+6. **Fusiona el PR** cuando esté aprobado.
+7. **Elimina la rama** para mantener el repositorio limpio.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
