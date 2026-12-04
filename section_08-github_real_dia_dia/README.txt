@@ -120,3 +120,31 @@ GITHUB REAL EN EL DÍA A DÍA
                 ```sh
                 $ git pull
                 ```
+        + Git: remote upstream
+            * Modificar el archivo README.md de Main Repository
+            * Mostrar los repositorios remotos configurados en tu proyecto
+                ```sh
+                $ git remote -v
+                ```
+            * Copiar la URL del Main Repository (MAIN REPOSITORY > Code > Code > HTTPS | Copy URL)
+            * Agregar un nuevo repositorio remoto
+                ```sh
+                $ git remote add upstream <MAIN-REPOSITORY-URL>
+                ```
+            * Mostrar los repositorios remotos configurados en tu proyecto
+                ```sh
+                $ git remote -v
+                ```
+            * Descargar los cambios directamente del main repository (remote)
+                ```sh
+                $ git pull upstream main
+                ```
+            * Descargar los cambios del fork repository (remote)
+                ```sh
+                $ git pull
+                ```
+            * Subir los cambios al fork repository (remote)
+                ```sh
+                $ git push
+                ```
+            * NOTA: Se recomienda no trabajar directamente en la rama `main` si no en otras ramas creadas a partir de `main`!!!

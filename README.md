@@ -817,6 +817,12 @@ Un pull request (PR) es una propuesta para fusionar los cambios de una rama en o
 $ git remote add origin git@github.com:<OWNER>/<REPOSITORY_NAME>.git
 ```
 
+- Agregar el repositorio original (del que hiciste un fork) como un remoto llamdo upstream (descarga y sincroniza cambios recientes en el local)
+
+```sh
+$ git remote add upstream <REPOSITORY-URL>
+```
+
 - Mostrar los respositorios remotos configurados
 
 ```sh
@@ -855,6 +861,12 @@ $ git push origin v0.0.1
 ```sh
 $ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
 $ git pull
+```
+
+- Descargar los cambios más recietnes del repositorio original (upstream) y los fusiona directamente en tu local
+
+```sh
+$ git pull upstream main
 ```
 
 ### Clone
