@@ -799,6 +799,14 @@ El flujo de trabajo de GitHub (GitHub Flow) es un método ligero basado en ramas
 6. **Fusiona el PR** cuando esté aprobado.
 7. **Elimina la rama** para mantener el repositorio limpio.
 
+### GitHub Fork
+
+Un Fork en GitHub es una copia de un repositorio de otra persona que queda en tu propia cuenta de GitHub. Sirve para experimentar, personalizar el proyecto o proponer cambios al repositorio original mediante un pull request, sin modificar directamente el proyecto ajeno.
+
+### Pull Request
+
+Un pull request (PR) es una propuesta para fusionar los cambios de una rama en otra, normalmente de una rama como `feature/login` hacia `main`. Permite que otras personas revisen, comenten y aprueben los cambios antes de integrarlos al proyecto.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
