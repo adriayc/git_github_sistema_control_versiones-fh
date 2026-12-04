@@ -148,3 +148,41 @@ GITHUB REAL EN EL DÍA A DÍA
                 $ git push
                 ```
             * NOTA: Se recomienda no trabajar directamente en la rama `main` si no en otras ramas creadas a partir de `main`!!!
+        + Tarea: Pull request
+            * En el repositorio local
+                - Cambiar de rama 
+                    ```sh
+                    $ git switch main
+                    ```
+                - Descargar los cambios del remoto
+                    ```sh
+                    $ git pull
+                    ```
+                - Crear una rama a partir de `main`
+                    ```sh
+                    $ git switch -c feature-branch
+                    ```
+                - Actualizar los archivos del repositorio local
+                    * Agregar y confirmar los cambios
+                - Subir la rama al remoto
+                    ```sh
+                    $ git push -u origin feature-branch
+                    ```
+            * En el repositorio remote
+                - Abre el Pull Request
+                    + Revisar, sugerir correccionar y aprobar o rechar el PR
+                - Merge el PR y eliminar la rama
+            * Nuevamente el en repositorio local
+                - Cambiar de rama
+                    ```sh
+                    $ git switch main
+                    ```
+                - Descargar los cambios del remoto
+                    ```sh
+                    $ git pull
+                    ```
+                - Eliminar la rama
+                    ```sh
+                    $ git branch -d feature-branch
+                    ```
+        
