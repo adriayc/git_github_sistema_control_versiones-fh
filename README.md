@@ -832,6 +832,12 @@ $ git push <BRANCH-NAME>
 $ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
 ```
 
+- Subir tu rama local al remoto y las deja vinculadas (en el futuro puede usar `git push` y `git pull`)
+
+```sh
+$ git push --set-upstream origin <BRANCH-NAME>
+```
+
 - Subir tags
 
 ```sh

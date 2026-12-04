@@ -28,4 +28,53 @@ GITHUB REAL EN EL DÍA A DÍA
                         Click 'Create'
             * NOTA: Realizar un cambio en el README.md, confirmar los cambios y tratar de subir al remoto.
                 - ERROR: GitHub lanza un error que no permite cambios en la rama main directamente sino a traves de pull request (PR).
+        + GitHub: Pull Request con cambios
+            * En el repositorio local
+                - Realizar cambios en el archivo README.md
+                - Crear una nueva rama
+                    ```sh
+                    $ git switch -c rama-cambios-readme
+                    ```
+                - Agregar los cambios del staging area
+                    ```sh
+                    $ git add .
+                    ```
+                - Confirmar los cambios
+                    ```sh
+                    $ git commit -m "docs: actualizar nombre del redme"
+                    ```
+                - Subir tu rama local al repositorio y las deja viculadas
+                    ```sh
+                    $ git push --set-upstream origin rama-cambios-readme
+                ```
+            * En el repositorio remoto
+                - Mostrar los Pull Requests (REPOSITORY > Code > 'Compare & pull request' ó REPOSITORY > Pull requests)
+                - Crear un pull request
+                    > Comparing changes
+                        > base: main        compare: rama-cambios-readme
+                        > Add a title*: `docs: actualizar nombre del readme`            # Puede modificar el nombre o mantenerlo
+                        > Add a description:                                            # Opcional
+                        > Assignees: {{Asignar Users que revisaran el PR}}
+                        Click 'Create pull request'
+                - NOTA: Revisar, agregar comentarios y aceptar o denegar el Pull Request (PR).
+                    Click 'Merge pull request'
+                        > Commit message: {{Default Message}}
+                        > Extended description: {{Default Description}}
+                        Click 'Confirm merge'
+                - Eliminar la rama `Delete branch` después de aceptar el Pull Request
+            * Verificar los cambios en la rama `main` del local
+                * Cambiar de rama
+                    ```sh
+                    $ git switch  main
+                    ```
+                * Descagar los cambios de la rama remoto
+                    ```sh
+                    $ git pull
+                    ```
+                * Eliminar la rama
+                    ```sh
+                    $ git branch -d rama-cambios-readme
+                    ```
+
+            
                             
