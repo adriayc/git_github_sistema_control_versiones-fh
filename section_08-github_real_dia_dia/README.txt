@@ -75,6 +75,48 @@ GITHUB REAL EN EL DÍA A DÍA
                     ```sh
                     $ git branch -d rama-cambios-readme
                     ```
-
-            
-                            
+        + GitHub: Fork y acutalizaciones del fork
+            * Buscar general de un repositorio
+            * Crear un `Fork` del repositorio
+                > Create a new fork
+                    > Owner*: adriayc       Repository name*: claude-asteroids
+                    > [TRUE] Copy the `main` branch only
+                    click 'Create fork'
+            * Verificar el historial de commits (Code > Commits)
+            * Habilitar los Issues (REPOSITORY > Settings)
+                > [TRUE] Issues
+                    > Issue permissions
+                        > Creating allowed by: All users
+            * Otras opciones
+                - Contribute            # Enviar los cambios mediante un PR
+                - Sync fork             # Descargar los cambios de la rama principal
+            * Clonar el repositorio remoto (fork) en local
+                - Copiar la URL (Code > Code)
+                    > Local
+                        > HTTPS
+                        > Copy URL
+                - Clonar el repositorio
+                    ```sh
+                    $ git clone <REPOSITORY-URL> <FOLDE-NAME>
+                    ```
+                - Actualizar el archivo README.md
+                - Agregar y confirmar los cambios
+                    ```sh
+                    $ git commit -am "feat: agregar instrucciones"
+                    ```
+                - Subir los cambios al remoto
+                    ```sh
+                    $ git push
+                    ```
+            * Verificar los cambios en repostorio remoto (Fork)
+            * Contribuir al repostorio principal mediante un Pull Request (FORK REPOSITORY > Contribute > Click 'Open pull request')
+                - Crear un nuevo Pull Request del repositorio Fork al principal
+            * Verificar el pull request en el repositorio principal (MAIN REPOSITORY > Pull requests)
+                - Seleccionar el pull request, puede aceptado o rechado los cambios del PR
+            * Verificar que ha sido aceptado o rechazado desde el repositorio fork (FORK REPOSITORY > Pull request)
+            * Actualizar el archivo README.md como Repository Owner desde el remoto
+            * Actualizar los cambios del Main Repository al Fork (FORK REPOSITORY > Sync fork > Click 'Update branch')
+            * Descargar los cambios del fork repository (remote)
+                ```sh
+                $ git pull
+                ```
