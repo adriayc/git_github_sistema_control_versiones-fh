@@ -807,6 +807,10 @@ Un Fork en GitHub es una copia de un repositorio de otra persona que queda en tu
 
 Un pull request (PR) es una propuesta para fusionar los cambios de una rama en otra, normalmente de una rama como `feature/login` hacia `main`. Permite que otras personas revisen, comenten y aprueben los cambios antes de integrarlos al proyecto.
 
+### GitHub Issues
+
+Los issues en GitHub son elementos para registrar, discutir y seguir tareas dentro de un repositorio: errores, ideas, mejoras, preguntas o trabajo pendiente. Funcionan como un sistema de seguimiento integrado en GitHub.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
