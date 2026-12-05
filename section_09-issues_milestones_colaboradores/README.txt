@@ -40,3 +40,36 @@ ISSUES, MILESTONES Y COLABORADORES
                     + Close as completed 
                     + Close as not planned 
                     + Close as duplicated
+        + Cerrar un issue mediante un commit
+            * Crear el archivo 'spiderman.md' en el directorio `inteligencia/perdedores`
+            * Agregar el contenido que resuelve un paso del issue
+            * Crear una rama
+                ```sh
+                $ git switch -c rama-spiderman
+                ```
+            * Agregar los cambios en el staging area
+                ```sh
+                $ git add .
+                ```
+            * Confirmar los cambios
+                ```sh
+                $ git commit -m "feat: agregar información de spiderman closes #5"          # Cierra el issue #5
+                ```
+            * Subir la rama al remoto en VSCode
+                - Click 'Publish Branch'
+            * Verificamos el pull request en el repositorio remoto
+                - Compara y pull request (Click 'Compare & pull request')
+                    > Open a pull request
+                        > base: main    compare: rama-spiderman
+                        > Add a title*: {{TITLE}}
+                        > Add a description: {{DESCRIPTION}}
+                        Click 'Create pull request'
+            * Revisar, aceptar o rechar el PR
+                Click 'Merge pull request'
+                Click 'Confirm merge'
+            * Eliminar la rama del remoto (Click 'Delete branch')
+            * Al revisar los issues del repositorio remoto, verificamos que ya no exite el issue con #5!!!
+            * En el repositorio local
+                - Cambiar a la rama main
+                - Descargar los últimos cambios del remoto
+                - Eliminar la rama `rama-spiderman`

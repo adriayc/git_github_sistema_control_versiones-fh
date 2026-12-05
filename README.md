@@ -811,6 +811,14 @@ Un pull request (PR) es una propuesta para fusionar los cambios de una rama en o
 
 Los issues en GitHub son elementos para registrar, discutir y seguir tareas dentro de un repositorio: errores, ideas, mejoras, preguntas o trabajo pendiente. Funcionan como un sistema de seguimiento integrado en GitHub.
 
+#### Palabras clave para cerrar issues
+
+Incluye cualquier de estas palabras seguida del número del issue (por ejemplo, #42) en el mensaje de tu commit o descripción del pull request:
+
+- close, closes, closed
+- fix, fixes, fixed
+- resolve, revolves, resolved
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
