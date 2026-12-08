@@ -831,6 +831,10 @@ Los Milestones en GitHub son hitos que agrupan issues y pull request bajo un obj
 
 Los colaboradores en GitHub son personas invitadas a trabajar directamente en un repositorio privado o personal. Recibe permisos de acceso, normalmente de escritura, para crear ramas, hacer commits, hacer push y participar en pull requests.
 
+### GitHub Wikis
+
+Las Wikis en GitHub son una sección de cada repositorio para crear y organizar documentación extensa: guías de uso, instalación, arquitectura, decisiones técnicas, tutoriales o preguntas frecuentes. Se editan con Markdown y pueden ser colaborativas.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
