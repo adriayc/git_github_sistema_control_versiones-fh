@@ -839,6 +839,10 @@ Las Wikis en GitHub son una sección de cada repositorio para crear y organizar 
 
 Los Projects en GitHub es la herramienta para planificar y hacer seguimiento del trabajo. Organiza issues, pull request y notas en tablas, tableros Kanban y roadmaps, conectándose automáticamente con la información de tus repositorios.
 
+### GitHub Pages
+
+Los GitHub Pages es un servicio gratuito de GitHub que publica un sitio web estático directamente desde un repositorio. Toma archivos HTML, CSS, JavaScript, opcionalmente los procesa con una compilación, y los publica como página web.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote

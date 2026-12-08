@@ -68,4 +68,41 @@ WIKIS, PROYECTOS Y GITHUB PAGES
                 - New view (Board)
                 - New view (Roadmap)
             * Otra forma de acceder a los proyectos ({{USERNAME}} > Projects)
-        
+        + GitHub Pages: Para sitios personales
+            * Crear un nuevo repositorio (Click '+' | 'New repository')
+                > Create a new repository
+                    > Owner*: {{USERNAME}}      Repository name*: {{USERNAME}}.github.io
+                    > Description: ...              # Optional
+                    > Configuration
+                        > Add README            on
+                        > Add license           MIT License
+                    Click 'Create repository'
+            * Copiar la URL HTTPS para clonar el repositorio
+            * Clonar el respositorio en local
+                ```sh
+                $ git clone https://github.com/{{USERNAME}}/{{REPOSITORY-NAME}}.git
+                ```
+            * Abrir el repositorio en VSCode
+                - Agregar los archivos necesarios del proeyecto (JS, HTML and CSS)
+                    + index.html
+                    + script.js
+                    + styles.css
+            * Agregar los cambios al staging area
+                ```sh
+                $ git add .
+                ```
+            * Confirmar los cambios
+                ```sh
+                $ git commit -m "feat: agregar sitio web"
+                ```
+            * Subir los cambios al remoto
+                ```sh
+                $ git push
+                ```
+            * Ir al repositorio remoto
+                - Construir y desplegar el GitHub Page (REPOSITORY > Settings > Pages > Build and Deployment)
+                    > Source: Deploy from a branch
+                    > branch
+                        main        / (root)        Click 'Save'
+                - Ver el sitio de GitHub Pages (REPOSITORY > Settings > Pages > GitHub Pages | click 'Visit site')
+            
