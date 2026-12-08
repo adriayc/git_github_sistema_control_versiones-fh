@@ -850,6 +850,12 @@ $ git push <BRANCH-NAME>
 $ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
 ```
 
+- Forzar la actualización del remoto (solo si nadie más ha subido cambios a esa rama desde el último fetch o pull)
+
+```sh
+$ git push --force-with-lease
+```
+
 - Subir tu rama local al remoto y las deja vinculadas (en el futuro puede usar `git push` y `git pull`)
 
 ```sh

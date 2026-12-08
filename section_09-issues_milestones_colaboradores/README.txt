@@ -73,3 +73,28 @@ ISSUES, MILESTONES Y COLABORADORES
                 - Cambiar a la rama main
                 - Descargar los últimos cambios del remoto
                 - Eliminar la rama `rama-spiderman`
+        + Tarea: Cerrar issues
+            * Crear una rama `rama-cerrar-issues`
+            * Agregar o modificar funcionalidad para cerrar una issues
+            * Subir los cambios mediante el Source Control de VSCode
+            * Crear un pull request
+            * Editar la descripción del PR (PR > Commnet > ... > Edit)
+                ```markdown
+                Este PR
+
+                closes #6                
+                ```
+                Click 'Update comment'
+            * Renombrar un commit
+                ```sh
+                $ git commit --amend -m "feat: agregar sección de películas de spiderman closes #4"
+                ```
+            * Forzar la actualización del remoto (solo si nadie más ha subido cambios a esa rama desde el último fetch o pull)
+                ```sh
+                $ git push --force-with-lease
+                ```
+            * Merge del pull request y confirmar el merge
+            * Eliminar la rama del PR
+            * Ver los Issues (REPOSITORY > Issues)
+            * Cerrar el issue (Click 'Close issue')
+        
