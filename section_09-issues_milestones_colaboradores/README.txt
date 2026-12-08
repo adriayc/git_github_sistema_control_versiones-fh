@@ -97,4 +97,29 @@ ISSUES, MILESTONES Y COLABORADORES
             * Eliminar la rama del PR
             * Ver los Issues (REPOSITORY > Issues)
             * Cerrar el issue (Click 'Close issue')
+        + Issue templates
+            * Configurar plantillas (REPOSITORY > Settings | Issues > Set up templates)
+                > Add template: select v
+                    Bug report | Feature request | Custom template
+            * Preview y editar el template `Bug report` (Click 'Preview and edit')
+                - Editar el template
+                    > Template name: Template para bugs...
+                    > About: Ayúdanos...
+                    > Template content: {{Modificar segun la necesidad}}
+                    > Optional additional items
+                        > Issue default title: `Bug:...` 
+                        > Assignees: {{Asignar users}}
+                        > Labels: {{Asignar Labels}}
+            * Proponer cambios (Click 'Propose changes')
+                > Commit changes
+                    > Commit message: `feat: agregar issue template para bugs`
+                    > Create a new branch for this commit and start a pull request
+                        : adriayc-issue-template-1
+                    Click 'Commit changes'
+            * Abrir, merge y confirmar el pull request
+            * Borrar la rama
+            * TEST: Crear un nuevo issue (Click 'New issue')
+                - Seleccioanr el `Bug template`
+                    > Add a title*: `Bug: Tenemos un problema con los archivos` 
+                    Click 'Create'
         
