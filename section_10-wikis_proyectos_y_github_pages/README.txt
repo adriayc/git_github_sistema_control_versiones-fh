@@ -55,4 +55,17 @@ WIKIS, PROYECTOS Y GITHUB PAGES
                         ```
                     > Edit message: ...             # Optinal
                     Click 'Save page'
-                    
+        + GitHub: Proyectos
+            * Habiliar los Projects (REPOSITORY > Settings | [TRUE] Projects)
+            * Crear un nuevo proyecto (REPOSITORY > Projects | Click 'New project' | Table)
+                > Project name: Legion Del Mal TEST
+                > [TRUE] import items from repository
+                Click 'Create project'
+            * Seleccionar el proyecto (REPOSITORY > Project > {{PROJECT}})
+                - View (Table)
+                    + Crear nuevo issue
+                    + Agregar item desde el repositorio
+                - New view (Board)
+                - New view (Roadmap)
+            * Otra forma de acceder a los proyectos ({{USERNAME}} > Projects)
+        

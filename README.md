@@ -835,6 +835,10 @@ Los colaboradores en GitHub son personas invitadas a trabajar directamente en un
 
 Las Wikis en GitHub son una sección de cada repositorio para crear y organizar documentación extensa: guías de uso, instalación, arquitectura, decisiones técnicas, tutoriales o preguntas frecuentes. Se editan con Markdown y pueden ser colaborativas.
 
+### GitHub Projects
+
+Los Projects en GitHub es la herramienta para planificar y hacer seguimiento del trabajo. Organiza issues, pull request y notas en tablas, tableros Kanban y roadmaps, conectándose automáticamente con la información de tus repositorios.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
