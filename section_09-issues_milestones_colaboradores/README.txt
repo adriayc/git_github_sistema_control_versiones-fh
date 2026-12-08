@@ -130,4 +130,16 @@ ISSUES, MILESTONES Y COLABORADORES
                     > Color: #587ec8
                     Click 'Create label'
             * NOTA: Usar el label en la creación de issues.
-            * También se puede usar en los templates configurados (REPOSITORY > Settings > General | Issues > Click 'Set up templates')
+            * También el label se puede asignar en los templates configurados (REPOSITORY > Settings > General | Issues > Click 'Set up templates')
+        + GitHub: Milestones - Un punto importante
+            * Crear un milestone (REPOSITORY > Issues | Milestones > Click 'Create a milestone')
+                > Create milestone
+                    > Title: Lanzamiento beta - Octubre
+                    > Due date (optional): Oct 21, 2026
+                    > Description (optional): El objetivo es...
+                    Click 'Create milestone'
+            * Seleccionar un issue y asinar un milestone (REPOSITORY > Issues)
+            * Crear dos nuevas issues y asignar el mismo milestone(REPOSITORY > Issues | Issues > Click 'New issue')
+            * Marcar una issue como completada o cerrar el issue
+            * Ver el milestone (REPOSITORY > Issues | Milestones)
+        

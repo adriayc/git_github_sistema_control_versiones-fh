@@ -823,6 +823,10 @@ Incluye cualquier de estas palabras seguida del número del issue (por ejemplo, 
 
 Los labels en GitHub son etiquetas de colores que clasifican issues, pull request y discussions. Sirven para indicar rápidamente el tipo de trabajo, prioridad, estado o área afectada.
 
+### GitHub Milestones
+
+Los Milestones en GitHub son hitos que agrupan issues y pull request bajo un objetivo común, como lanzar la version `v1.0.0` o terminar el MVP. Permite ver el progreso, los elementos pendientes y una fecha límite opcional.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
