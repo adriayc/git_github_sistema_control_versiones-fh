@@ -827,6 +827,10 @@ Los labels en GitHub son etiquetas de colores que clasifican issues, pull reques
 
 Los Milestones en GitHub son hitos que agrupan issues y pull request bajo un objetivo común, como lanzar la version `v1.0.0` o terminar el MVP. Permite ver el progreso, los elementos pendientes y una fecha límite opcional.
 
+### GitHub Collaborators
+
+Los colaboradores en GitHub son personas invitadas a trabajar directamente en un repositorio privado o personal. Recibe permisos de acceso, normalmente de escritura, para crear ramas, hacer commits, hacer push y participar en pull requests.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote

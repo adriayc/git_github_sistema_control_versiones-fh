@@ -142,4 +142,18 @@ ISSUES, MILESTONES Y COLABORADORES
             * Crear dos nuevas issues y asignar el mismo milestone(REPOSITORY > Issues | Issues > Click 'New issue')
             * Marcar una issue como completada o cerrar el issue
             * Ver el milestone (REPOSITORY > Issues | Milestones)
+        + Colaboradores a un repositorio
+            * Agregar personas como Colaboradores (REPOSITORY > Settings > Collaborators | Click 'Add people')
+                > Add people to {{REPOSITORY-NAME}}
+                    > Search by username, full name, or email: ...
+                    Click 'Add to repository'
+            * NOTA: 
+                - La persona invitada puede aceptar/rechar la invitación como colaborador
+                - Agregar rulesets para hacer cambios directamente en el `main` (REPOSITORY > Settings > Rulesets | Rulesets > Click 'New ruleset')
+                - El colaborador no tiene total acceso al repositorio, si quiere darle control absoluto debe realizar la `Transferencia de propiedad`!!!
+            * WARNING: 
+                - Transferencia de propiedad al colaborador (REPOSITORY > Settings > Transfer ownership | Click 'Transfer')
+            * Otras configuraciones de seguridad:
+                - Restingir la edicion de Wikis (REPOSITORY > Settings > Wikis | [FALSE] Restrict editing to collaborators only)
+                - Permisos a issues solo a Colaboradores (REPOSITORY > Settings > Issues > Issues permissions | Creation allowed by: Collaborators only)
         
