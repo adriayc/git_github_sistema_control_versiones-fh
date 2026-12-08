@@ -819,6 +819,10 @@ Incluye cualquier de estas palabras seguida del número del issue (por ejemplo, 
 - fix, fixes, fixed
 - resolve, revolves, resolved
 
+### GitHub Labels
+
+Los labels en GitHub son etiquetas de colores que clasifican issues, pull request y discussions. Sirven para indicar rápidamente el tipo de trabajo, prioridad, estado o área afectada.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote

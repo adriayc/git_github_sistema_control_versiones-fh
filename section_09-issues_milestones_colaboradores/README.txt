@@ -122,4 +122,12 @@ ISSUES, MILESTONES Y COLABORADORES
                 - Seleccioanr el `Bug template`
                     > Add a title*: `Bug: Tenemos un problema con los archivos` 
                     Click 'Create'
-        
+        + Labels - Etiquetas
+            * Crear nuevo etiqueta (REPOSITORY > Issues | Labels > Click 'New label')
+                > New label
+                    > Name: Mejora de software
+                    > Description: Está es una descripción opcional             # Optional
+                    > Color: #587ec8
+                    Click 'Create label'
+            * NOTA: Usar el label en la creación de issues.
+            * También se puede usar en los templates configurados (REPOSITORY > Settings > General | Issues > Click 'Set up templates')
