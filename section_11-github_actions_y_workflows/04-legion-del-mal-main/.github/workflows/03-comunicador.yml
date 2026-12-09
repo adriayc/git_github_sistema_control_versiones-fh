@@ -19,6 +19,18 @@ on:
         required: true
         default: "La misión fue un éxito"
 
+      # cow_character
+      cow_character:
+        description: "Personaje"
+        required: true
+        type: choice
+        options:
+          - eyes
+          - ghostbusters
+          - dragon
+          - fox
+          - king
+
       prioridad:
         description: "Nivel de prioridad"
         required: true
@@ -33,10 +45,21 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      # Instalación dentro del runner
+      - name: Instalar el transmisor de la Legión
+        run: sudo apt-get install -y cowsay
+
       - name: Imprimir inputs
         run: |
-          echo "Inputs:"
+          echo "=========================================="
+          echo "        Transmisión interceptada          "
+          echo "=========================================="
           echo ""
-          echo "Villano: ${{ inputs.villano }}"
-          echo "Nivel: ${{ inputs.prioridad }}"
-          echo "Mensaje: ${{ inputs.mensaje }}"
+          echo "De: ${{ inputs.villano }}"
+          echo ""
+          echo "Fecha: $(date -y +"%d/%m/%Y - %H:%M UTC")"
+          echo "--------Mensaje--------"
+          cowsay -f "${{ inputs.cow_character }}" "${{ inputs.mensaje }}"
+          echo ""
+          echo "--- ${{ inputs.villano }}"
+          echo "..."

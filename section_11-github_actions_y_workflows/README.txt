@@ -92,4 +92,26 @@ GITHUB ACTIONS Y WORKFLOWS
                     > Mensaje para el consejo*: La misión fue un éxito
                     > Nivel de prioridad: 🟡 Alta
                     Click 'Run workflow'
+        + Instalaciones dentro del runner
+            * Actualizar el archivo `03-comunicador.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    > ¿Qué villano envía el mensaje?*: Lex Luthor
+                    > Mensaje para el consejo*: La misión fue un éxito
+                    > Nivel de prioridad: 🟡 Alta
+                    Click 'Run workflow'
+            * Actualizar nuevamente el archivo `03-comunicador.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    > ¿Qué villano envía el mensaje?*: Lex Luthor
+                    > Mensaje para el consejo*: La misión fue un éxito
+                    > Personaje*: ghostbusters
+                    > Nivel de prioridad: 🔴 Crítica
+                    Click 'Run workflow'
         
