@@ -63,4 +63,33 @@ GITHUB ACTIONS Y WORKFLOWS
                 - Revisar la `build` del workflow `Acceso a la Fortaleza Prohibida`
             * Volver a modificar el archivo `02-acceso-fortaleza.yml` en local
             * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+        + Recibir data externa hacia el workflow
+            * Crear un archivo `03-comunicador.yml` en el directorio `.github/workflow/` del repositorio local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    > ¿Qué villano envía el mensaje?*: Lex Luthor
+                    Click 'Run workflow'
+            * Actualizamos el archivo `03-comunicador.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    > ¿Qué villano envía el mensaje?*: Lex Luthor
+                    > Mensaje para el consejo*: La misión fue un éxito
+                    > Nivel de prioridad: 🟢 Normal
+                    Click 'Run workflow'
+            * Actualizamos nuevamente `03-comunicador.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    > ¿Qué villano envía el mensaje?*: Lex Luthor
+                    > Mensaje para el consejo*: La misión fue un éxito
+                    > Nivel de prioridad: 🟡 Alta
+                    Click 'Run workflow'
         
