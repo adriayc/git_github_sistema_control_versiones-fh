@@ -13,3 +13,25 @@ GITHUB ACTIONS Y WORKFLOWS
                 - Cambiar de rama `git switch main`
                 - Descargar los últimos cambios del remoto `git pull`
                 - Mostrar los reposiotrio remotos configuradors `git remote -v`
+        + Mi primer Workflow
+            * Crear un nuevo workflow (REPOSITORY > Actions > Simple workflow | Click 'Configure')
+                > {{REPOSITORY-NAME}} / .github / workflows / {{FILE-NAME}}.yml in `main`
+                    > Edit | Preview
+                        ```yml
+                        {{WORKFLOW CONTENT}}
+                        ```
+                    > Marketplace | Documentation
+                    Click 'Commit changes...'
+                        > Commit changes
+                            > Commit message: `feat: agregar mi primer workflow`
+                            > Commit directly to the main branch
+                            Click 'Commit changes'        
+            * Seleccionar el workflow (REPOSITORY > Actions > Select workflow)
+                - Ver la construcción (Click 'build')
+                - Volver a ejecutar el workflow ({{WORKFLOW-NAME}} > Click 'Run workflow')
+                    > Use workflow from: main
+                    Click 'Run workflow'
+                - Editar el archivo del workflow ({{WORKFLOW-NAME}} > Workflow file > Click 'Edit')
+            * En el repositorio local
+                - Descargar los últimos cambios del remoto `git pull`
+        

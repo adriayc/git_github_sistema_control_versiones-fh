@@ -843,6 +843,10 @@ Los Projects en GitHub es la herramienta para planificar y hacer seguimiento del
 
 Los GitHub Pages es un servicio gratuito de GitHub que publica un sitio web estático directamente desde un repositorio. Toma archivos HTML, CSS, JavaScript, opcionalmente los procesa con una compilación, y los publica como página web.
 
+### Workflow
+
+Un workflow en GitHub es un proceso automatizado, definido en un archivo YAML dentro de tu repositorio, que ejecuta uno o más trabajos (jobs) cuando ocurre un evento. Forma parte de GitHub Actions.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
