@@ -15,7 +15,7 @@ ERRORES=0
 AVISOS=0
 
 echo "╔══════════════════════════════════════╗"
-echo "║     CONTROL DE CALIDAD DEL MAL       ║"
+echo "║   🔍 CONTROL DE CALIDAD DEL MAL     ║"
 echo "╚══════════════════════════════════════╝"
 echo ""
 echo "Revisión solicitada por: Lex Luthor"
@@ -78,8 +78,8 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 echo "📋 Verificando fichas de villanos..."
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
-if ls miembros/*.yml 1>/dev/null 2>&1; then
-  for ficha in miembros/*.yml; do
+if ls villanos/*.yml 1>/dev/null 2>&1; then
+  for ficha in villanos/*.yml; do
     NOMBRE=$(grep "^nombre:" "$ficha" | head -1 | sed 's/nombre: *//;s/"//g')
     if [ -z "$NOMBRE" ]; then
       NOMBRE=$(basename "$ficha" .yml)
@@ -106,11 +106,11 @@ echo "━━━━━━━━━━━━━━━━━━━━━━━━�
 echo "📋 Verificando inteligencia sobre héroes..."
 echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
 
-if ls inteligencia/perdedores/*.md 1>/dev/null 2>&1; then
-  TOTAL_EXPEDIENTES=$(ls inteligencia/perdedores/*.md | wc -l)
+if ls inteligencia/*.md 1>/dev/null 2>&1; then
+  TOTAL_EXPEDIENTES=$(ls inteligencia/*.md | wc -l)
   echo "  📁 $TOTAL_EXPEDIENTES expedientes de héroes en la base de datos."
 
-  for expediente in inteligencia/perdedores/*.md; do
+  for expediente in inteligencia/*.md; do
     HEROE=$(basename "$expediente" .md)
     if ! grep -q "## Estrategia recomendada" "$expediente"; then
       echo "  ⚠️  $HEROE — Falta la estrategia recomendada."
@@ -159,4 +159,4 @@ else
     echo ""
   fi
   exit 0
-fi 
+fi

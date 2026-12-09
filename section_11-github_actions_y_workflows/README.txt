@@ -124,4 +124,10 @@ GITHUB ACTIONS Y WORKFLOWS
                     Click 'Run workflow'
             * Verificar los commits de GitHub y los cambios que realizo el users
             * NOTA: Un vez que se ejecuto el cron del workflow en GitHub deshabilita el `cron`!!!
+        + Ejecutar script personalizados
+            * Crear un archivo `05-control-calidad.yml` en el directorio `.github/workflow/` del repositorio local
+            * Crear otro archivo `validar-planes.sh` en el directorio `scripts/` del repositorio local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build` del workflow creado en local
         
