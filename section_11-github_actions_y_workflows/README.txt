@@ -34,4 +34,17 @@ GITHUB ACTIONS Y WORKFLOWS
                 - Editar el archivo del workflow ({{WORKFLOW-NAME}} > Workflow file > Click 'Edit')
             * En el repositorio local
                 - Descargar los últimos cambios del remoto `git pull`
+        + Variables de usuario y entorno
+            * Crear el archivo `01-reclutamiento.yml` en el directorio `.github/workflow/` del repositorio local
+            * Agregar, Confirmar Cambios `feat: agregar workflow de reclutamiento de agente` y Sync Changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build`  eel workflow de `reclutamiento` creado en local
+            * Seguir trabajando en el workflow desde el local
+            * Agregar, Confirmar Cambios `feat: agregar reporte de identidad al workflow de reclutamiento` y Sync Changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build` del workflow de `reclutamiento` actualizado en local
+            * Seguir nuevamente trabajando en el workflow desde el local
+            * Agregar, Confirmar Cambios `feat: agregar pasos para capacidades del agente y reconocimiento del terrono en el workflow de reclutamiento` y Sync Changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build` del workflow de `reclutamiento` actualizado en local
         
