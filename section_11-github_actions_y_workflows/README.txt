@@ -114,4 +114,14 @@ GITHUB ACTIONS Y WORKFLOWS
                     > Personaje*: ghostbusters
                     > Nivel de prioridad: 🔴 Crítica
                     Click 'Run workflow'
+        + CRON Jobs - Programar tareas
+            * Crear un archivo `04-informe-diario.yml` en el directorio `.github/workflow/` del repositorio local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow')
+                    > Use workflow form
+                        Branch: main
+                    Click 'Run workflow'
+            * Verificar los commits de GitHub y los cambios que realizo el users
+            * NOTA: Un vez que se ejecuto el cron del workflow en GitHub deshabilita el `cron`!!!
         
