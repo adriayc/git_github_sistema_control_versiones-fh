@@ -105,4 +105,23 @@ WIKIS, PROYECTOS Y GITHUB PAGES
                     > branch
                         main        / (root)        Click 'Save'
                 - Ver el sitio de GitHub Pages (REPOSITORY > Settings > Pages > GitHub Pages | click 'Visit site')
-            
+        * GitHub Pages: Para repositorios
+            * Crear un directorio `docs/` dentro del repositorios
+                - Agregar la pagina web estática (archivos de HTML, CSS y JavaScript)
+            * Cambiar de rama `git switch main`
+            * Descargar los cambios del remoto `git pull`
+            * Crear una nueva rama `git switch -c rama-sitio-web`
+            * Agregar los cambios al staging area `git add .`
+            * Confirmar los cambios `git commit -m "feat: agregar el sitio web"`
+            * Subir los cambios al remoto con Source Control de VSCode
+            * Comparar y crear el pull request en el remoto
+                - Crear, Merge y Confirmar el pull request
+                - Eliminar la rama
+            * Construir y desplegar el sitio estático (REPOSITORY > Settings > Pages > Build and deployment)
+                > Build and deployment
+                    > Source: Deploy from a branch
+                    > Branch:
+                        main    /docs       Click 'Save'
+            * Visitar la URL del sitio (REPOSITORY > Settings > Pages > GitHub Pages > Click 'Visit site')
+            * NOTA: Funciona tanto en repositorios publicos y privados pero el sitio será publico.
+        
