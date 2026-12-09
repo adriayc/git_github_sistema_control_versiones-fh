@@ -47,4 +47,20 @@ GITHUB ACTIONS Y WORKFLOWS
             * Agregar, Confirmar Cambios `feat: agregar pasos para capacidades del agente y reconocimiento del terrono en el workflow de reclutamiento` y Sync Changes con el Source Control de VSCode
             * En el repositorio remoto
                 - Revisar el `build` del workflow de `reclutamiento` actualizado en local
+        + Action: checkout
+            * Crear un archivo `02-acceso-fortaleza.yml` en el directorio `.github/workflow/` del repositorio local
+            * Agregar, confirmar los cambios `feat: agregar workflow para acceso a la Fortaleza Prohibida` y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar la `build` del workflow `Acceso a la Fortaleza Prohibida`
+            * Volver a modificar el archivo `02-acceso-fortaleza.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar la `build` del workflow `Acceso a la Fortaleza Prohibida`
+                - ERROR: No souch file or directory!!!
+            * Corregir el error en el archivo `02-acceso-fortaleza.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar la `build` del workflow `Acceso a la Fortaleza Prohibida`
+            * Volver a modificar el archivo `02-acceso-fortaleza.yml` en local
+            * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
         
