@@ -143,7 +143,7 @@ $ git config --global core.editor "nano" # Recomendado!!!
 $ git config --global core.editor "vi"
 $ git config --global core.editor "code --wait" # VSCode
 
-# Ingrear al text editor (NANO)
+# Ingresar al text editor (NANO) de las configuraciones
 $ git config --global -e
 ## NANO:
 ### * CTRL + S - guardar cabios
@@ -167,6 +167,18 @@ $ git config --global init.defaultBranch main
 
 ```sh
 $ git config core.autocrlf true
+```
+
+- Configurar para que `git pull` solo actualize la rama mediante fast-forward
+
+```sh
+$ git config --global pull.ff only
+```
+
+- Configurar para que `git pull` use rebase por defecto
+
+```sh
+$ git config --global pull.rebase true
 ```
 
 ### init
@@ -628,4 +640,121 @@ $ git rebase --continue
 
 ```sh
 $ git rebase --abort
+```
+
+## GitHub
+
+GitHub es una plataforma en la nube para almacenar, compartir y colaborar en proyectos de sofware. Está construida sobre Git y permite gestionar el ciclo completo de desarrollo: planificar tareas, escribir código, revisar cambios, probar, desplegar y mantener aplicaciones.
+
+Otras alternativas a GitHub:
+
+- GitLab
+- Gitbucket
+
+### Qué permite hacer
+
+- Guardar repositorios remotos de código, de modo que puedes acceder a ellos desde cualquier requipo y recuperar versiones anteriores.
+- Colaborar con otras personas mediante ramas, pull, requests, revisiones de código y comentarios.
+- Registrar incidentes (issues), asignar tareas y organizar el trabajo en proyectos o tableros.
+- Automatizar pruebas, complilaciones y despliegues con GitHub Actions.
+- Publicar versiones, documentación y releases de un proyecto.
+
+### Release tags
+
+Un release tag es un tag de Git usado para marcar una versión publicable de tu proyecto, por ejemplo `v1.0.0`. En GitHub, ese tag puede convertirse en un `Release`: una página pública con notas de versión, fecha y, si corresponde, archivos descargables.
+
+### LICENSE
+
+En el contexto de Git y plataformas como GitHub o GitLab, el archivo `LICENSE` (o LICENSE.md/ LICENSE.txt) es un documento de texto plano ubicado en la raíz del repositorio que define los términos legales bajo los cuales otras personas pueden usar, modificar y distribuir tu código.
+
+Si un repositorio público no tiene un archivo LICENSE, aplican las leyes de derecho de autor por defecto ("todos los derechos reservados"): otros pueden ver él código, pero legalmente no tiene permiso para copiarlo ni usarlo.
+
+#### Licencias más comunes
+
+| **Licencia**        | **Tipo**        | **¿Qué permite?**                                                     | **Condición principal**                                                                               |
+| :------------------ | :-------------- | :-------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------- |
+| **_MIT_**           | Permisiva       | Uso comercial, modificacion, distribución y uso privado.              | Conserva el aviso de copyright y la licencia original.                                                |
+| **_Apache 2.0_**    | Permisiva       | Igual que MIT, pero incluye concesión expresa de derechos de patentes | Conserva el aviso de copyright e indicar cambios realiazados.                                         |
+| **_GPL v3_**        | Copyleft        | uso comercial, modificación y distribución.                           | Cualquier proyecto derivado que se distribuya debe usar la misma licencia y liberar su código fuente. |
+| **_Unlicense CCO_** | Dominio público | Cualquier uso sin restricciones.                                      | Ninguna (renuncia a los derechos de autor).                                                           |
+
+### Badges o Etiquetas de Shields.io
+
+Las badges o etiquestas de Shields.io son pequeñas imágenes que meustras en el `README.md` de GitHub para comunicar información rápida: versión, licencia, estado de pruebas, lenguaje, frameworks o enlaces. Shields.io genera esas imágenes, normalmente en SVG, para incluirlas en archivos Markdown.
+
+## Commands (relacionado a GitHub)
+
+### Remote
+
+- Vincular tu repositorio local con un remoto (asigna el alias `origin` para no tener que escribir la URL completa)
+
+```sh
+$ git remote add origin git@github.com:<OWNER>/<REPOSITORY_NAME>.git
+```
+
+- Mostrar los respositorios remotos configurados
+
+```sh
+$ git remote -v
+```
+
+### Push
+
+- Subir por primera vez tu rama local `main` al remoto `origin`
+
+```sh
+$ git push <BRANCH-NAME>
+$ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
+```
+
+- Subir tags
+
+```sh
+# Todos los tags
+$ git push --tags
+
+# Un tag en particular
+$ git push origin v0.0.1
+```
+
+### Pull
+
+- Descargar los cambios recientes desde el remoto
+
+```sh
+$ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
+$ git pull
+```
+
+### Clone
+
+- Clonar un repositorio remoto en local
+
+```sh
+$ git clone <REPOSITORY-URL>
+
+# En una carpeta específica
+$ git clone <REPOSITORY-URL> <FOLDER-NAME>
+```
+
+## GitHub CLI
+
+GitHub CLI es la herramienta oficial de línea de comandos de GitHub, conocido como `gh`. Permite usar funciones de GitHub - repositorios, issues, pull requests, Actions y realeases - directamente desde la temrinal, sin abrir el navegador.
+
+## Commnads (GitHub CLI)
+
+### Versión
+
+- Muestra la version de GitHub CLI
+
+```sh
+$ gh --version
+```
+
+## Auth
+
+- Autenticar con GitHub CLI
+
+```sh
+$ gh auth login
 ```
