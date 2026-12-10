@@ -863,6 +863,10 @@ Una organización en GitHub es una cuenta copartida donde un equipo, una empresa
 
 Los teams de una organización de GitHub son grupos de miembros que reflejan la estructura de tu empresa o grupo, con mencioens y permisos de acceso en cascada. Los usas para da a verias personas el mismo acceso a repositorios en un solo paso, en lugar de configurarlo persona por persona.
 
+### GitHub Gist
+
+Un gist es una forma sencilla de compartir fragmentos de código con otras personas. Con una gist puedes compartir un solo archivo, partesd e un archivo o aplicaciones completas. Cada gistes, en realidad, un repositorio Git pequeño, así que también tiene historial de cambios.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
