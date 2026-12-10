@@ -26,6 +26,14 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 - **Permite trabajar en paralelo**: mediante ramas, un equipo puede desarrollar una función nueva o corregir un error sin alterar la versión principal.
 - **Reduce pérdidas de trabajo**: evita depender de copias como `proyecto_final_v2_definitivo.zip`, ya que todas las versiones están organizadas en un repositorio.
 
+## .gitgnore
+
+`.gitignore` es una archivo de texto que le indica al Git qué archivos o carpetas no deben rastrearse en un repositorio. Sirve para excluir archivos temporales, generados, personales o con datos sensibles, evitando que se incluyan en los commits.
+
+## .gitkeep
+
+`.gitkeep` es un archivo vacío de marcador que se coloca dentro de una carpeta para que Git pueda conservar esa carpeta en el respositorio.Git no rastrea directorios vacios: rastrea archivos, por lo que una carpeta sin contenido no se incluirá en un commit ni aparecerá al cloar el proyecto.
+
 ## Git Commands
 
 ### Version
@@ -204,6 +212,18 @@ $ git commit -m "<MESSAGE>"
 $ git commit -m "Initial commit"
 ```
 
+- Renemobrar el nombre del commit
+
+```sh
+$ git commit --amend -m "NEW_MESSAGE"
+```
+
+- Agregar y guardar los cambios
+
+```sh
+$ git commit -am "MESSAGE"
+```
+
 ### Restore
 
 - Descartar todos los cambios locales no confirmados
@@ -255,6 +275,9 @@ $ git log --author='Adriano'
 
 # A partir de un termino de busqueda
 $ git log --grep="chore"
+
+# De un archivo en específico
+$ git log <PATH_FILE>
 ```
 
 ### Alias
@@ -271,4 +294,81 @@ $ git config --global.s "status -s"
 
 ```sh
 $ git s
+```
+
+### Diff
+
+- Mostrar las diferencias o cambios entre distintos estados
+
+```sh
+# Compara lo que tienes en el directorio de trabajo con el área de staging
+$ git diff
+
+# Compara los cambios que ya están en el área de preparación
+$ git diff --staged
+```
+
+### Reset
+
+- Deshacer commit(s) conservando cambios con state
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --soft HASH_ID
+
+# Deshacer el último commit
+$ git reset --soft HEAD^
+$ git reset --soft HEAD~1
+```
+
+- Deshacer commit(s) conservando cambios sin stage
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --mixed HASH_ID
+
+# Deshacer el último commit
+$ git reset --mixed HEAD^
+$ git reset --mixed HEAD~1
+```
+
+- Deshacer commit(s) descartando cambios (destructivo)
+
+```sh
+# Deshacer los commits posteriores a HASH
+$ git reset --hard HASH_ID
+
+# Deshacer un commit antes a HASH
+$ git reset --hard HASH_ID^
+
+# Deshacer el último commit
+$ git reset --hard HEAD^
+$ git reset --hard HEAD~1
+
+# Deshacer los últimos cambios (sin confirmar)
+$ git reset --hard
+```
+
+### Reflog
+
+- Muestra el historila local de movimiento de HEAD y las ramas (commmit, cambios de rama, reset, merge, rebase y checkout)
+
+```sh
+$ git reflow
+```
+
+### Mv
+
+- Mover o renombrar un archivo o carpeta ya rastreada
+
+```sh
+$ git mv CURRENT_FILE_PATH NEW_FILE_PATH
+```
+
+### Rm
+
+- Eliminar archivos del área de staging y directorio de trabajo
+
+```sh
+$ git rm <FILE_PATH>
 ```
