@@ -799,6 +799,14 @@ El flujo de trabajo de GitHub (GitHub Flow) es un método ligero basado en ramas
 6. **Fusiona el PR** cuando esté aprobado.
 7. **Elimina la rama** para mantener el repositorio limpio.
 
+### GitHub Fork
+
+Un Fork en GitHub es una copia de un repositorio de otra persona que queda en tu propia cuenta de GitHub. Sirve para experimentar, personalizar el proyecto o proponer cambios al repositorio original mediante un pull request, sin modificar directamente el proyecto ajeno.
+
+### Pull Request
+
+Un pull request (PR) es una propuesta para fusionar los cambios de una rama en otra, normalmente de una rama como `feature/login` hacia `main`. Permite que otras personas revisen, comenten y aprueben los cambios antes de integrarlos al proyecto.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
@@ -807,6 +815,12 @@ El flujo de trabajo de GitHub (GitHub Flow) es un método ligero basado en ramas
 
 ```sh
 $ git remote add origin git@github.com:<OWNER>/<REPOSITORY_NAME>.git
+```
+
+- Agregar el repositorio original (del que hiciste un fork) como un remoto llamdo upstream (descarga y sincroniza cambios recientes en el local)
+
+```sh
+$ git remote add upstream <REPOSITORY-URL>
 ```
 
 - Mostrar los respositorios remotos configurados
@@ -822,6 +836,12 @@ $ git remote -v
 ```sh
 $ git push <BRANCH-NAME>
 $ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
+```
+
+- Subir tu rama local al remoto y las deja vinculadas (en el futuro puede usar `git push` y `git pull`)
+
+```sh
+$ git push --set-upstream origin <BRANCH-NAME>
 ```
 
 - Subir tags
@@ -841,6 +861,12 @@ $ git push origin v0.0.1
 ```sh
 $ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
 $ git pull
+```
+
+- Descargar los cambios más recietnes del repositorio original (upstream) y los fusiona directamente en tu local
+
+```sh
+$ git pull upstream main
 ```
 
 ### Clone
