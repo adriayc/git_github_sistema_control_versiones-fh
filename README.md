@@ -807,6 +807,30 @@ Un Fork en GitHub es una copia de un repositorio de otra persona que queda en tu
 
 Un pull request (PR) es una propuesta para fusionar los cambios de una rama en otra, normalmente de una rama como `feature/login` hacia `main`. Permite que otras personas revisen, comenten y aprueben los cambios antes de integrarlos al proyecto.
 
+### GitHub Issues
+
+Los issues en GitHub son elementos para registrar, discutir y seguir tareas dentro de un repositorio: errores, ideas, mejoras, preguntas o trabajo pendiente. Funcionan como un sistema de seguimiento integrado en GitHub.
+
+#### Palabras clave para cerrar issues
+
+Incluye cualquier de estas palabras seguida del número del issue (por ejemplo, #42) en el mensaje de tu commit o descripción del pull request:
+
+- close, closes, closed
+- fix, fixes, fixed
+- resolve, revolves, resolved
+
+### GitHub Labels
+
+Los labels en GitHub son etiquetas de colores que clasifican issues, pull request y discussions. Sirven para indicar rápidamente el tipo de trabajo, prioridad, estado o área afectada.
+
+### GitHub Milestones
+
+Los Milestones en GitHub son hitos que agrupan issues y pull request bajo un objetivo común, como lanzar la version `v1.0.0` o terminar el MVP. Permite ver el progreso, los elementos pendientes y una fecha límite opcional.
+
+### GitHub Collaborators
+
+Los colaboradores en GitHub son personas invitadas a trabajar directamente en un repositorio privado o personal. Recibe permisos de acceso, normalmente de escritura, para crear ramas, hacer commits, hacer push y participar en pull requests.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
@@ -836,6 +860,12 @@ $ git remote -v
 ```sh
 $ git push <BRANCH-NAME>
 $ git push -u oring main    # Solo por única y primera vez `-u origen`, luego lo obvimos
+```
+
+- Forzar la actualización del remoto (solo si nadie más ha subido cambios a esa rama desde el último fetch o pull)
+
+```sh
+$ git push --force-with-lease
 ```
 
 - Subir tu rama local al remoto y las deja vinculadas (en el futuro puede usar `git push` y `git pull`)
