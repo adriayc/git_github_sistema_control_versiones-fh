@@ -847,6 +847,22 @@ Los GitHub Pages es un servicio gratuito de GitHub que publica un sitio web est�
 
 Un workflow en GitHub es un proceso automatizado, definido en un archivo YAML dentro de tu repositorio, que ejecuta uno o más trabajos (jobs) cuando ocurre un evento. Forma parte de GitHub Actions.
 
+### Organization
+
+Una organización en GitHub es una cuenta copartida donde un equipo, una empresa o un proyecto de código abierto colabora en muchos repositorios a la vez, con herramientas de seguridad y administración de acceso. Funciona como un contenedor para el trabajo compartido y le da un nombre y una marca propios.
+
+#### Qué permite hacer
+
+- **Repositorios compartios:** la organización es la propietaria, no una persona.
+- **Miembros y roles:** puedes invitar a personas y asignarles distintos niveles de acceso.
+- **Equipos:** agrupaciones de usuarios con acceso a ciertos repositorios; cada equipo puede tener acceso de lectura, escritura o administración.
+- **Acceso granular:** administras por separado el accesso a repositorios, proyectos y aplicaciones.
+- **Equipos anidados:** puedes reflehar la estructura del grupo, con permisos en cascada y menciones.
+
+### GitHub Teams
+
+Los teams de una organización de GitHub son grupos de miembros que reflejan la estructura de tu empresa o grupo, con mencioens y permisos de acceso en cascada. Los usas para da a verias personas el mismo acceso a repositorios en un solo paso, en lugar de configurarlo persona por persona.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
