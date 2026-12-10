@@ -859,6 +859,10 @@ Una organización en GitHub es una cuenta copartida donde un equipo, una empresa
 - **Acceso granular:** administras por separado el accesso a repositorios, proyectos y aplicaciones.
 - **Equipos anidados:** puedes reflehar la estructura del grupo, con permisos en cascada y menciones.
 
+### GitHub Teams
+
+Los teams de una organización de GitHub son grupos de miembros que reflejan la estructura de tu empresa o grupo, con mencioens y permisos de acceso en cascada. Los usas para da a verias personas el mismo acceso a repositorios en un solo paso, en lugar de configurarlo persona por persona.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
