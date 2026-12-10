@@ -34,6 +34,39 @@ Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y adm
 
 `.gitkeep` es un archivo vacío de marcador que se coloca dentro de una carpeta para que Git pueda conservar esa carpeta en el respositorio.Git no rastrea directorios vacios: rastrea archivos, por lo que una carpeta sin contenido no se incluirá en un commit ni aparecerá al cloar el proyecto.
 
+## Branch
+
+Una Branch (rama) en Git es una línea independiente de desarrollo: te permite trabajar en una función, corrección o experimento sin modificar directamente la rama principal, normalmente `main`.
+
+### Fast-Forward
+
+Fast-forward en Git es una forma de fusionar ramas en la que Git simplemente mueve el puntero de la rama destino hacia el último commit de la rama que estás integrando. No crea un commit de fusión porque no hay divergencia entre las ramas.
+
+### Unión automática
+
+La unión automática en Git (merge automático) ocurre cuando Git puede combinar los cambios de dos ramas sin que una persona tenga que resolver conflictos. Git compara las líneas modificadas de cada rama y las integra si no se superponen.
+
+### Merge con conflictos
+
+Un merge con conflictos ocurre cuando Git intenta unir dos ramas, pero encuentra cambios incompatibles que no puede decidir automáticamente. Normalmente sucede cuando dos personas modifican las mimas líneas del mismo archivo, o cuando una modifica un archivo y otra la elimina.
+
+Formas de evitar conflictos:
+
+- **Git rebase**
+
+`Git rebase` sirve para reaplicar los commits de tu rama actual sobre otra base, nomarmalmente la versión más reciente de `main`. A diferencia de `git merge` no crea necesariamente un commit de fusión: reorganiza tu historial para que parezca que trabajaste desde la base actualizada.
+
+## Tags (Etiquetas)
+
+Los tags en Git son etiquestas que marcan un punto específico del historial, normalmente para identificar una versión o release, como `v2.1.0`. A diferencia de una rama, un tag normalmente no se mueve: sique apuntando al mismo commit.
+
+En `v2.1.0`, los números suelen seguir **_versionado semántico_** _(Sematic Versioning)_ (vMAJOR.MINOR.PATCH):
+
+- **v** - Prefijo opcional de "versión"
+- **2** - MAJOR: cambios que rompen compatibilidad (cambios grandes o incompatibles)
+- **1** - MINOR: nuevas funciones compantibles (funciones nuevas)
+- **0** - PATCH: correcciones de errores (bug fixes o correcciones pequeñas)
+
 ## Git Commands
 
 ### Version
@@ -371,4 +404,89 @@ $ git mv CURRENT_FILE_PATH NEW_FILE_PATH
 
 ```sh
 $ git rm <FILE_PATH>
+```
+
+### Branch
+
+- Listar todas las ramas
+
+```sh
+$ git branch
+```
+
+- Crear una nueva rama
+
+```sh
+$ git branch <BRANCH-NAME>
+```
+
+- Crear y cambiar de rama
+
+```sh
+$ git switch -c <BRANCH-NAME>
+```
+
+- Cambiar de rama
+
+```sh
+$ git switch <BRANCH-NAME>
+```
+
+- Fusionar o integrar los cambios de una raama a otra
+
+```sh
+$ git merge <BRANCH-NAME>
+```
+
+- Cancerlar la fusión (meger) en curso
+
+```sh
+$ git merge --abort
+```
+
+- Eliminar la rama
+
+```sh
+# Solo si ya fue fusionada
+$ git branch -d <BRANCH-NAME>
+
+# Si tiene cambios sin fusionar y los quieres descartar
+$ git branch -D <BRANCH-NAME>
+```
+
+## Tag
+
+- Crear un tag (Etiqueta)
+
+```sh
+# Tag que apunta al HEAD o último commit (sin semantic versioning)
+$ git tag <TAG-NAME>
+
+# Tag que apunta al HEAD o último commit (con semantic versioning)
+$ git tag -a <TAG_VERSION> -m "<TAG MESSAGE>"
+$ git tag -a v1.0.0 -m "Versión 1.0.0"
+
+# Tag que a un past commit
+$ git tag -a <TAG_VERSION> <COMMIT-HASH> -m "<TAG MESSAGE>"
+$ git tag -a v1.0.0 ffb48f0 -m "Versión 1.0.0"
+```
+
+- Listar todos los tags
+
+```sh
+$ git tag
+```
+
+- Mostrar información detalla de un tag
+
+```sh
+$ git show <TAG_VERSION>
+$ git show v1.0.0
+```
+
+- Eliminar un tag (localmente)
+
+```sh
+$ git tag -d <TAG_VERSION>
+$ git tag -d v1.0.0
 ```
