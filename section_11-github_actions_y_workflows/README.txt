@@ -142,4 +142,15 @@ GITHUB ACTIONS Y WORKFLOWS
                 - Revisar el `build` del workflow creado en local
             * OPTIONAL: Crear un archivo `.env` en el respositorio y cual genera un error al ejecutar el workflow
                 - Luego vuelva a eliminar el archivo `.env`
-                
+        - Tarea - Depurar Workflows
+            * Crear dos archivos `06a-espia-error.yml` y `06b-espia-error-ejecucion.yml` en el directorio `.github/workflows/`
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Ejecutar manualmente el workflow ({{WORKFLOW}} > Click 'Run workflow') [workflow `06a-espia-error.yml`]
+                    > Use workflow form
+                        Branch: main
+                    Click 'Run workflow'
+                - Revisar el `build` del workflow creado en local [workflow `06b-espia-error-ejecucion.yml`]
+            * Resolver los errores del workflow `06b-espia-error-ejecucion.yml`
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+        
