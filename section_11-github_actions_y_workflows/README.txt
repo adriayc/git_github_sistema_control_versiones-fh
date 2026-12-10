@@ -130,4 +130,16 @@ GITHUB ACTIONS Y WORKFLOWS
             * Agregar, confirmar los cambios y sync changes con Source Control de VSCode
             * En el repositorio remoto
                 - Revisar el `build` del workflow creado en local
-        
+        - Depurar scripts y workflows
+            * En el repositorio remoto
+                - Continuar con la depuracion del `build` del workflow
+            * Resolver las reglas para que pasen la validación correctamente
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build` del workflow creado en local
+            * Resolver los errores de `validar-planes.sh`
+            * En el repositorio remoto
+                - Revisar el `build` del workflow creado en local
+            * OPTIONAL: Crear un archivo `.env` en el respositorio y cual genera un error al ejecutar el workflow
+                - Luego vuelva a eliminar el archivo `.env`
+                
