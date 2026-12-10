@@ -13,3 +13,262 @@
 - Tokyo Night
 - Material icon theme
 - Flow Icons (Opcional)
+
+## Sistema de Control de Versiones
+
+Un Sistema de Control de Versiones (SCV o VCS) es un sofware que resgistra y administra los cambios realizados en los archivos de un proyecto a lo largo del tiempo. Permite guardar "instancias" de cada versión, consultar quién cambió qué y cuándo, y recuperar un estado anterior si algo sale mal.
+
+### ¿Para qué sirve?
+
+- **Mantiene un historial**: guarda cada modificación con autor, fecha y un mensaje que explica el cambio.
+- **Permite volver atrás**: puedes restaurar un archivo o el proyecto completo a una versión anterior.
+- **Facilitar el trabajo en equipo**: varias personas pueden editar el mismo proyecto y combinar sus cambios, detectando conflictos cuando existen.
+- **Permite trabajar en paralelo**: mediante ramas, un equipo puede desarrollar una función nueva o corregir un error sin alterar la versión principal.
+- **Reduce pérdidas de trabajo**: evita depender de copias como `proyecto_final_v2_definitivo.zip`, ya que todas las versiones están organizadas en un repositorio.
+
+## Git Commands
+
+### Version
+
+- Mostrar la versión
+
+```sh
+$ git --version
+$ git -v
+```
+
+### Help
+
+- Mostrar la documentación o ayuda de todo los comandos
+
+```sh
+$ git help
+```
+
+- Mostrar la documentación o ayuda de un comando
+
+```sh
+$ git --help <COMMAND>
+$ git --help commit
+## Tecla q: para salir
+```
+
+### Config
+
+- Configuraciones iniciales
+
+```sh
+$ git config --global user.name "<YOUR_NAME>"
+$ git config --global user.email "<YOUR_EMAIL>"
+```
+
+- Mostrar o cambiar el editor de texto
+
+```sh
+# Mostrar el text editor
+$ git config --global core.editor
+
+# Cambiar el text editor
+$ git config --global core.editor "<TEXT_EDITOR>"
+$ git config --global core.editor "nano" # Recomendado!!!
+$ git config --global core.editor "vi"
+$ git config --global core.editor "code --wait" # VSCode
+
+# Ingrear al text editor (NANO)
+$ git config --global -e
+## NANO:
+### * CTRL + S - guardar cabios
+### * CTRL + X - salir
+## VI:
+### * i - insertar texto antes del cursor
+### * a - insertar texto después del cursor
+### * h, j, k, l: izquierda, abajo, arriba, derecha
+### * x - borrar el carácter bajo el cursor
+### * dd - borrar la línea completa
+### * ESC + :wq! - guardar y salir (forzado)
+```
+
+- Establecer una nueva rama predeterminada global
+
+```sh
+$ git config --global init.defaultBranch main
+```
+
+- Covierte automáticamente los saltos de línea (Warning especialmente de Windows).
+
+```sh
+$ git config core.autocrlf true
+```
+
+### init
+
+- Inicializar el repositorio
+
+```sh
+$ git init
+```
+
+### Branch
+
+- Renombrar una rama
+
+```sh
+# Si te encuentras actualmente en la rama actual
+$ git branch -M <BRANCH_NAME>
+$ git branch -M main
+```
+
+### Status
+
+- Muestra el estado actual del repositorio
+
+```sh
+$ git status
+```
+
+- Muestra el estado actual del respositorio (en formato corto)
+
+```sh
+$ git status -s
+```
+
+### ADD
+
+- Agregar cambios al área de staging
+
+```sh
+# Agregar un archivo
+$ git add <FILE>
+
+# Agregar todos los archivos
+$ git add .
+```
+
+### Reset
+
+- Eliminar los cambios del área de staging
+
+```sh
+$ git reset <FILE>
+```
+
+- Eliminar todos los cambios del área de staging
+
+```sh
+$ git reset
+```
+
+### Restore
+
+- Eliminar los cambios del área de staging
+
+```sh
+$ git restore --staged <FILE>
+```
+
+### Commit
+
+**feat:** Añade una nueva caracteristica o funcionalidad al proyecto.
+
+**fix:** Corrige un error o bug en el código.
+
+**docs:** Cambios exclusivos en la documentación (README, comentarios, etc).
+
+**style:** Cambios que no afectan al significado del código (espacios en blanco, formato, punto y coma).
+
+**refactor:** Refactorización del código que no corrige un bug ni añade una nueva caracteristica.
+
+**perf:** Cambios orientados a mejorar el rendimiento.
+
+**test:** Añadir tests nuevos o corregir los ya existentes.
+
+**build:** Cambios en el sistema de compilación o dependencias externas.
+
+**ci:** Cambios en los archivos de configuración y scripts de integración continua (CI/CD).
+
+**chore:** Tareas de mantenimiento general que no modifican el código de producción ni los tests.
+
+**revert:** Revierte un commit anterior.
+
+Ejemplo:
+
+```sh
+# El mensaje del commit debe ser una `acción en el presente`
+$ feat: agregar validación de correo en el formulario
+```
+
+- Registar los cambios en el repositorio
+
+```sh
+$ git commit -m "<MESSAGE>"
+$ git commit -m "Initial commit"
+```
+
+### Restore
+
+- Descartar todos los cambios locales no confirmados
+
+```sh
+$ git restore .
+```
+
+- Descartar los cambios de un archivo no confirmado
+
+```sh
+$ git restore <FILE>
+$ git restore index.html
+```
+
+### Checkout
+
+- Descartar todos los cambios no confirmados (No recomenado su uso!!!)
+
+```sh
+$ git checkout -- .
+```
+
+### Log
+
+- Ver historial de cambios
+
+```sh
+$ git log
+## :q - para salir
+
+# Formato largo
+$ git log -p
+
+# Formato corto
+$ git log --oneline
+
+# Historial de confirmaciones (commits) con estadisticas de los archivos modificados
+$ git log --stat
+
+# De los últimos dos cambios
+$ git log -2
+
+# De hace 2 semanas
+$ git log --since="2 weeks ago"
+
+# De un usuario particular
+$ git log --author='Adriano'
+
+# A partir de un termino de busqueda
+$ git log --grep="chore"
+```
+
+### Alias
+
+- Crear un alias
+
+```sh
+# Alias para mostrar los estados de cambios en formato corto `git status -s`
+$ git config --global.<ALIAS> "<COMMAND>"
+$ git config --global.s "status -s"
+```
+
+- Usar el alias para mostar los estados de cambios en formato corto
+
+```sh
+$ git s
+```
