@@ -198,4 +198,31 @@ GITHUB ACTIONS Y WORKFLOWS
                     > Secret*: {{MAIL_PASSWORD}}
                     Click 'Add secret'
             * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+        + Acciones creadas con AI - Releases automáticos
+            * Crear un archivos `08-tag-to-release.yml` en el directorio `.github/workflows/`    
+            * Abrir la terminal de Cloude Code
+                ```sh
+                $ cloude
+                ```
+            * Cloude Code (Terminal)
+                > @08-tag-to-release.yml Necesito crear un workflow o acción que, cuando se cree un tag, automaticamente cree el release tag. Necesito que también añadas la información de los logs y lo que cambió en esa versión.
+
+                > Do you want to overwrite 08-tag-to-release.yml?
+                    1. yes,
+                    2. Yes, allow all edits during this session (shift + tab) [TRUE]
+                    3. No
+            * NOTA: Siempre revisar el código generado por AI!!!!
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+            * En el repositorio remoto
+                - Revisar el `build` del workflow creado por AI
+            * Crear un tag en local
+                ```sh
+                $ git tag -a v1.5.0 -m "Versión 1.5.0 lista para pruebas"
+                ```
+            * Subir el tag al remoto
+                ```sh
+                $ git push --tags
+                ```
+            * En el repositorio remoto
+                - Revisar el `build` del workflow creado por AI
         
