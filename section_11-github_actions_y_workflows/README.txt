@@ -153,4 +153,49 @@ GITHUB ACTIONS Y WORKFLOWS
                 - Revisar el `build` del workflow creado en local [workflow `06b-espia-error-ejecucion.yml`]
             * Resolver los errores del workflow `06b-espia-error-ejecucion.yml`
             * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+        + Aciones creadas con AI - Responder a un issue
+            * Crear un archivos `07-bienvenido-brainiac.yml` en el directorio `.github/workflows/`
+            * Abrir la terminal de Cloude Code
+                ```sh
+                $ cloude
+                ```
+            * Cloude Code (Terminal)
+                > /model
+
+                Select model
+                > 1. Default (recomendado) [TRUE]
+                    2. Opus (1M context)
+                    3. Fable
+
+                > @07-bienvenido-brainiac.yml Necesito que me crees una acción o workflow en el cual me permita responderle inmediatamente cuando una persona crea un issue, que su issue está siendo revisado por Brainiac.
+                NOTA: Usar `wisperflow.ai` para el dictado por vos!!!
+
+                > Do you want to overwrite 07-bienvenido-brainiac.yml?
+                    1. yes,
+                    2. Yes, allow all edits during this session (shift + tab) [TRUE]
+                    3. No
+            * NOTA: Siempre revisar el código generado por AI!!!!
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
+            * Crear un nuevo issue (REPOSITORY > Issues > Issues > Click 'New issue' | Blank issue)
+                > Create new issue in ...
+                    > Add a title*: Hola mmundo
+                    > Add a description:
+                        > Write | Preview
+                            ```sh
+                            Saludos a todos, esta es una prueba 
+                            ```
+                    Click 'Create'
+            * NOTA: Verficamos que el workflow esta funcionando correctamente!!!
+            * Cloude Code (Terminal)
+                > @07-bienvenido-brainiac.yml Necesito que agregues un envío de correo electrónico. ¿Lo vas a enviar al correo electrónico? adriano@google.com
+            * Crear los secretos (REPOSITORY > Settings > Secrets and variables | Actions > Secrets | Click 'New repository secret')
+                > New secret
+                    > Name*: MAIL_USERNAME
+                    > Secret*: {{MAIL_USERNAME}}
+                    Click 'Add secret'
+                 > New secret
+                    > Name*: MAIL_PASSWORD
+                    > Secret*: {{MAIL_PASSWORD}}
+                    Click 'Add secret'
+            * Agregar, confirmar los cambios y sync changes con el Source Control de VSCode
         
