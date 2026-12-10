@@ -682,6 +682,123 @@ Si un repositorio público no tiene un archivo LICENSE, aplican las leyes de der
 
 Las badges o etiquestas de Shields.io son pequeñas imágenes que meustras en el `README.md` de GitHub para comunicar información rápida: versión, licencia, estado de pruebas, lenguaje, frameworks o enlaces. Shields.io genera esas imágenes, normalmente en SVG, para incluirlas en archivos Markdown.
 
+### Markdown
+
+Markdown es un lenguaje de marcado ligero para dar formato a texto usando símbolos sencillos, como #, \*, - y backticks. Se usa mucho en GitHub para archivos README.md, documentación, issues, pull requests y notas.
+
+#### Títulos
+
+```markdown
+# Título 1
+
+## Título 2
+
+### Título 3
+
+#### Título 4
+
+##### Título 5
+
+###### Título 6
+```
+
+#### Énfasis en el texto
+
+```markdown
+**negrita**
+Texto en negrita.
+
+_cursiva_
+Texto en cursiva.
+
+~~tachado~~
+Texto tachado.
+
+`código`
+Código en línea dentro de una frase.
+```
+
+#### Listas
+
+```markdown
+- item
+- item
+- item
+
+Listar con viñetas (puede usar `-` o `*`).
+
+1. item
+2. item
+3. item
+
+Listas numeradas
+
+- [] tarea
+- [x] hecha
+
+Casillas de tareas.
+```
+
+#### Enlaces e Imágenes
+
+[texto](https://url)
+Un enlace con el texto que quieras.
+
+![alt](imange.png)
+Insertar una imagen.
+
+#### Citas, Líneas y Emojis
+
+```markdown
+> texto citado
+> Cita en bloque, con barra lateral.
+
+---
+
+Linea horizontal separadora.
+
+:rocket @usario #12
+Emoji por código, mención a persona y enlace a un issue/PR.
+```
+
+#### Bloques de código
+
+```js
+const suma = (a, b) => a + b;
+console.log(suma(2, 3));
+```
+
+#### Tablas
+
+| Comando | Qué hace |
+| ------- | -------- |
+| add     | agregar  |
+| commit  | guardar  |
+
+#### Avisos
+
+> [!NOTE]
+> Información útil para el lector.
+
+> [!WARNING]
+> Algo que requiere atención.
+
+También existen [!TIP], [!IMPORTANT] y [!CAUTION].
+
+### GitHub Flow
+
+El flujo de trabajo de GitHub (GitHub Flow) es un método ligero basado en ramas para colaborar en código, revisar cambios y desplegar con frecuencia manteniendo la rama pricipal `main` siempre estable.
+
+#### Pasos del GitHub flow
+
+1. **Crear una rama** desde `main` para una funcionalidad o correción.
+2. **Haz cambios** en esa rama.
+3. **Haz commmits** y súbelos a GitHub.
+4. **Abre un pull request (PR)** para proponer que tus cambios se integren en `main`.
+5. **Recibe revisión y comentarios;** realiza ajustes si son necesarios.
+6. **Fusiona el PR** cuando esté aprobado.
+7. **Elimina la rama** para mantener el repositorio limpio.
+
 ## Commands (relacionado a GitHub)
 
 ### Remote
@@ -719,7 +836,7 @@ $ git push origin v0.0.1
 
 ### Pull
 
-- Descargar los cambios recientes desde el remoto
+- Descargar los cambios recientes desde el remoto (integra inmediatamente en tu rama actual)
 
 ```sh
 $ git pull origin <BRANCH-NAME>     # Es opcional `origin <BRANCH-NAME>`
@@ -735,6 +852,14 @@ $ git clone <REPOSITORY-URL>
 
 # En una carpeta específica
 $ git clone <REPOSITORY-URL> <FOLDER-NAME>
+```
+
+### Fetch
+
+- Descarga los cambios nuevos del remoto al local (sin tocar tu rama ni tus archivos)
+
+```sh
+$ git fetch
 ```
 
 ## GitHub CLI
