@@ -67,6 +67,34 @@ En `v2.1.0`, los números suelen seguir **_versionado semántico_** _(Sematic Ve
 - **1** - MINOR: nuevas funciones compantibles (funciones nuevas)
 - **0** - PATCH: correcciones de errores (bug fixes o correcciones pequeñas)
 
+## Git stash
+
+`git stash` sirve para guardar temporalmente cambios que aún no quieres confirmar y limpiar tu directorio de trabajo. Es útil cuando estás a mitad de una tarea y necesitas cambiar de rama, corregir un bug urgente o actualizar tu código sin hace un commit incompleto.
+
+## Git rebase
+
+`git rebase` sirve para mover o reaplicar los commits de tu rama actual sobre otra base, normalmente la versión más reciente de `main`. Su objetivo principal es mantener un historial lineal y limpio antes de fusionar o abrir un pull request.
+
+**_NOTAS:_**
+
+- Nunca hagas rebase de commits que ya compartiste con otros.
+- El rebase es para tu rama local, antes del push.
+- El merge es para lo que ya es público.
+
+## Git rebase interactivo
+
+El rebase interactivo `git rebase -i` permite revisar y modificar una serie de commits antes de aplicarlos: puedes cambiar mensajes, reordenarlos, unirlos, editar su contenido o eliminarlos. Es útil para limpiar una rama antes de hacer `push` o abrir un pull request.
+
+**Acciones disponibles:**
+
+- **pick** - Conservar el commit tal como está.
+- **reword** - Conserva los cambios, pero permite cambiar el mensaje.
+- **edit** - Pausa el rebase para modificar los archivos o dividir el commit.
+- **squash** - Une el commit con el anterior y permite editar el mensaje final.
+- **fixup** - Une el commit con el anterior y descarta su mensaje.
+- **drop** - Elimina el commit.
+- **exec** - Ejecuta un comando de terminal en ese punto.
+
 ## Git Commands
 
 ### Version
@@ -197,6 +225,12 @@ $ git reset <FILE>
 
 ```sh
 $ git reset
+```
+
+- Deshacer el último commit (usa por defecto el modo --mixed)
+
+```sh
+$ git reset HEAD^
 ```
 
 ### Restore
@@ -454,7 +488,7 @@ $ git branch -d <BRANCH-NAME>
 $ git branch -D <BRANCH-NAME>
 ```
 
-## Tag
+### Tag
 
 - Crear un tag (Etiqueta)
 
@@ -489,4 +523,109 @@ $ git show v1.0.0
 ```sh
 $ git tag -d <TAG_VERSION>
 $ git tag -d v1.0.0
+```
+
+### Stash
+
+- Guardar temporalmente los cambios
+
+```sh
+# Solo archivos rastreados
+$ git stash
+
+# También agrega los archivos no rastreados (untracked file)
+$ git stash -u
+
+# Añadiendo un mensaje descriptivo
+$ git stash -u -m "<MESSAGE>"
+$ git stash push -u -m "<MESSAGE>"
+```
+
+- Listar todos los cambios termporales guardados
+
+```sh
+$ git stash list
+```
+
+- Recuperar y eliminar un cambio temporal
+
+```sh
+# El último
+$ git stash pop
+
+# Uno específico
+$ git stash pop <SHASH_INDEX>
+$ git stash pop stash@{1}
+```
+
+- Recuperar y conservar un cambio temporal
+
+```sh
+# El último
+$ git stash apply
+
+# Uno específico
+$ git stash apply <SHASH_INDEX>
+$ git stash apply stash@{1}
+```
+
+- Eliminar un cambios temporales
+
+```sh
+# El último
+$ git stash drop
+
+# Uno específico
+$ git stash drop <SHASH_INDEX>
+$ git stash drop stash@{1}
+```
+
+- Borrar todos los cambios temporales
+
+```sh
+$ git stash clear
+```
+
+- Mostrar información detallade de un stash
+
+```sh
+# Más general
+$ git show stash@{2}
+
+# Más del stash
+$ git stash show stash@{2}
+```
+
+### Rebase
+
+- Tomar los commits de una rama y los vuelve a aplicar uno por uno encima de otra rama
+
+```sh
+$ git rebase <BRANCH-NAME>
+```
+
+- Abrir el modo interaactivo
+
+```sh
+$ git rebase -i HEAD~3
+
+# Aciones principales
+## pick   - conserva el commit tal como está
+## reword - Conserva los cambios, pero permite editar el mensaje
+## edit   - Pausa el rebase para modificar archivos o dividir el commit
+## squash - Une el commit con el anterior y permite escribir un mensaje nuevo
+## fixup  - Use los commit con el anterior y descarta su mensaje
+## drop   - elimina el commit
+```
+
+- Continúa el proceso tras resolver un conflicto
+
+```sh
+$ git rebase --continue
+```
+
+- Cancelar el rebase y devuelve la rama a su estado anterior
+
+```sh
+$ git rebase --abort
 ```
